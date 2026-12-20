@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "tiny-urdu-asr-web", "runtimeExecutable": "python3", "runtimeArgs": ["-m", "http.server", "8765", "--directory", "/Users/muhammadzafar/Desktop/tiny-urdu-stt/web"], "port": 8765 }
+  ]
+}

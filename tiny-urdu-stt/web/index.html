@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Urdu ASR · 4.5M parameters, runs in your browser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0f1115; --card:#171a21; --line:#262b36; --text:#e8eaf0; --muted:#9aa3b2; --accent:#3ddc97; --rec:#ff5a5f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Inter, system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing:-0.01em; }
+  .sub { color: var(--muted); margin: 0 0 28px; line-height: 1.5; }
+  .card { background: var(--card); border:1px solid var(--line); border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+  .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  button, label.btn { appearance:none; border:1px solid var(--line); background:#1f2430; color:var(--text); padding: 12px 18px; border-radius: 10px;
+           font: 500 15px Inter, sans-serif; cursor:pointer; }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  #rec { background: var(--accent); color:#06281a; border-color: transparent; min-width: 170px; }
+  #rec.on { background: var(--rec); color: #fff; }
+  #timer { font-variant-numeric: tabular-nums; color: var(--muted); min-width: 52px; }
+  #status { color: var(--muted); font-size: 14px; margin-top: 14px; min-height: 20px; }
+  #out { font-family: "Noto Nastaliq Urdu", serif; direction: rtl; text-align: right; font-size: 26px; line-height: 2.3; min-height: 90px;
+         white-space: pre-wrap; }
+  #out.empty { color: var(--muted); font-size: 18px; font-family: Inter, sans-serif; direction:ltr; text-align:left; line-height:1.5; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 10px; }
+  audio { width: 100%; margin-top: 14px; }
+  table { width:100%; border-collapse: collapse; font-size: 14px; }
+  td, th { padding: 7px 6px; border-bottom: 1px solid var(--line); text-align:left; }
+  th { color: var(--muted); font-weight: 500; }
+  tr.me td { color: var(--accent); font-weight: 600; }
+  footer { color: var(--muted); font-size: 12.5px; line-height: 1.6; margin-top: 26px; }
+  a { color: var(--accent); }
+  input[type=file] { display:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tiny Urdu ASR</h1>
+  <p class="sub">A 4.5M-parameter Urdu speech recognizer, distilled from Urdu Sukhan ASR. It runs entirely in your browser:
+    your recording never leaves your device.</p>
+
+  <div class="card">
+    <div class="row">
+      <button id="rec" disabled>Loading model…</button>
+      <span id="timer">0:00</span>
+      <label class="btn" for="file">Upload audio</label>
+      <input id="file" type="file" accept="audio/*">
+      <button id="selftest" disabled title="Transcribe a bundled benchmark clip and compare with the Python output">Self-test</button>
+    </div>
+    <div id="status"></div>
+    <audio id="player" controls hidden></audio>
+  </div>
+
+  <div class="card">
+    <div id="out" class="empty">Press record, speak Urdu for a few seconds, then stop.</div>
+    <div class="meta" id="meta"></div>
+  </div>
+
+  <div class="card">
+    <table>
+      <tr><th>Model</th><th>Params</th><th>UrduSpeech CER / WER</th><th>FLEURS CER / WER</th></tr>
+      <tr class="me"><td>Tiny Urdu ASR (this page, greedy)</td><td>4.48M</td><td>15.2 / 30.5</td><td>15.7 / 39.4</td></tr>
+      <tr><td>Tiny Urdu ASR + 3-gram LM (offline)</td><td>4.48M + LM</td><td>15.0 / 27.2</td><td>14.8 / 35.8</td></tr>
+      <tr><td>Urdu Sukhan ASR (teacher)</td><td>809M</td><td>13.0 / 23.4</td><td>6.3 / 16.2 *</td></tr>
+      <tr><td>whisper-small</td><td>244M</td><td>–</td><td>19.0 / 42.9 *</td></tr>
+    </table>
+    <div class="meta">CER ignores spaces. UrduSpeech: hand-corrected benchmark (Std). * as reported on the model's own card (different text normalization).</div>
+  </div>
+
+  <footer>
+    Student: Conformer-CTC, characters, trained only on teacher transcripts (pure distillation). Teacher:
+    <a href="https://huggingface.co/Loudness-ai/urdu-sukhan-asr-v1">Loudness-ai/urdu-sukhan-asr-v1</a> (CC BY-NC 4.0); checker:
+    <a href="https://huggingface.co/kingabzpro/whisper-large-v3-urdu">kingabzpro/whisper-large-v3-urdu</a>; audio:
+    <a href="https://huggingface.co/datasets/ASLP-lab/UrduSpeech">ASLP-lab/UrduSpeech</a> (CC BY 4.0).
+    This model is for non-commercial use (CC BY-NC 4.0).
+  </footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
