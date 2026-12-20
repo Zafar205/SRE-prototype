@@ -1,0 +1,34 @@
+{
+ "best": {
+  "alpha": 0.3,
+  "beta": 2.0,
+  "CER": 11.71,
+  "WER": 23.0
+ },
+ "results": [
+  {
+   "model": "teacher (Urdu Sukhan)",
+   "params": "809M",
+   "CER-nospace": 14.6,
+   "WER": 25.8
+  },
+  {
+   "model": "checker (large-v3-urdu)",
+   "params": "1.55B",
+   "CER-nospace": 10.5,
+   "WER": 18.8
+  },
+  {
+   "model": "student greedy",
+   "params": "4.48M",
+   "CER-nospace": 15.9,
+   "WER": 31.3
+  },
+  {
+   "model": "student + 3-gram LM",
+   "params": "4.48M + LM",
+   "CER-nospace": 15.0,
+   "WER": 27.2
+  }
+ ]
+}

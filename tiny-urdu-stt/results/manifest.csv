@@ -1,0 +1,521 @@
+uid,dataset,category,ref,path,dur
+urduspeech-CS_00000,urduspeech-CS,COMEDYSHOW,"Hello? Hello, تارا کدھر ہے؟",/kaggle/working/eval_audio/urduspeech-CS_00000.wav,2.244
+urduspeech-CS_00001,urduspeech-CS,DRAMA,Hello بتول میں عاصم بات کر رہا ہوں,/kaggle/working/eval_audio/urduspeech-CS_00001.wav,3.36
+urduspeech-CS_00002,urduspeech-CS,FILM,اور میاں جی نے بھی کہہ دیا I'm sorry Fuad,/kaggle/working/eval_audio/urduspeech-CS_00002.wav,2.7
+urduspeech-CS_00003,urduspeech-CS,INTERVIEWS,اور ڈائمنڈ ٹیز کے کان میں پہن لو اور بالکل بہت اچھی لک آتی ہے۔ مطلب پوری bling bling ہے نا یہ تو۔,/kaggle/working/eval_audio/urduspeech-CS_00003.wav,5.079
+urduspeech-CS_00004,urduspeech-CS,NEWS,detect ہوئے ہیں جن کو polio کا مرض ہوا ہے اور ان میں سے ہمارے لیے again,/kaggle/working/eval_audio/urduspeech-CS_00004.wav,4.657
+urduspeech-CS_00005,urduspeech-CS,PODCAST,یار greatness آپ greatness کس کو کہہ رہے ہیں شاعری میں؟ کس بات کو کہیں گے greatness?,/kaggle/working/eval_audio/urduspeech-CS_00005.wav,4.961
+urduspeech-CS_00006,urduspeech-CS,POETRY,اس کا مجھے آج تک نقصان یہ ہوا کہ آج تک اپنی صحیح تاریخ پیدائش معلوم نہیں ہوئی passport اور visa کا form بھرتے ہوئے بڑی دشواری ہوتی ہے,/kaggle/working/eval_audio/urduspeech-CS_00006.wav,8.454
+urduspeech-CS_00007,urduspeech-CS,PROSES,Ford company نے ان کو پیغام بھیجا,/kaggle/working/eval_audio/urduspeech-CS_00007.wav,2.379
+urduspeech-CS_00008,urduspeech-CS,ROADSIDE,میرے خیال سے BNU کی پڑھائی میں کچھ بھی نہیں ہے بس chill ہی ہے تھوڑی fun وغیرہ کرو اپنا time pass کرو اور چلے جاؤ ادھر ڈگری لینے کون اتا ہے میرے بھائی,/kaggle/working/eval_audio/urduspeech-CS_00008.wav,7.847
+urduspeech-CS_00009,urduspeech-CS,VLOG,ہم اس کو نہیں use کریں گے۔ میرے پاس فاونڈیشن نہیں ہے۔ مسئلہ یہ ہے,/kaggle/working/eval_audio/urduspeech-CS_00009.wav,3.257
+urduspeech-CS_00010,urduspeech-CS,YOUTUBEREVIEWS,آپ کو لگا دیکھ کے ہائے cute رات کو گاڑی میں سو گئے۔ ہاں اب یہ نہیں ہونا چاہیے۔ ہاں مگر ہوا۔ وہی بات ہے اگر مالی کا بیٹا,/kaggle/working/eval_audio/urduspeech-CS_00010.wav,5.872
+urduspeech-CS_00011,urduspeech-CS,COMEDYSHOW,لڑکے میں پوٹینشل ہے، کر لے گا۔ Very well done beta. Very good confidence as well. آئیے، بیٹھیے۔,/kaggle/working/eval_audio/urduspeech-CS_00011.wav,5.298
+urduspeech-CS_00012,urduspeech-CS,DRAMA,میں تمہاری insult کا احساس دلا रही ہوں۔ منگنی तो اس نے अपने گھر वालों की वजह سے کی تھی۔ یا پھر اس لیے کہ शायद तुम जैसा احمق کوئی اسے ملے گا ہی નહીં۔,/kaggle/working/eval_audio/urduspeech-CS_00012.wav,9.28
+urduspeech-CS_00013,urduspeech-CS,FILM,maintain-ment میں کٹائی تھی وہیں تھی۔ وہ کٹائی کراتے ہوئے سمجھ میں نہیں آ رہی تھی۔,/kaggle/working/eval_audio/urduspeech-CS_00013.wav,3.797
+urduspeech-CS_00014,urduspeech-CS,INTERVIEWS,ایک بندی روز جم جاتی ہے تو پھر ساری طرح کے کپڑے پہن سکتی ہے بندی۔ Seriously,/kaggle/working/eval_audio/urduspeech-CS_00014.wav,4.287
+urduspeech-CS_00015,urduspeech-CS,NEWS,JF-17 Thunder سے متعلق تفصیلات پوچھی گئیں,/kaggle/working/eval_audio/urduspeech-CS_00015.wav,2.7
+urduspeech-CS_00016,urduspeech-CS,PODCAST,بھائی وہ ایک سالوں پرانا آرٹ فارم ہے وہ ایک آپ کی تاریخ ہے آپ نارتھ انڈیا میں بھانڈ کلچر کی تاریخ پڑھیں Claire Pamment کی اس پہ کتابیں بھی ہیں,/kaggle/working/eval_audio/urduspeech-CS_00016.wav,9.838
+urduspeech-CS_00017,urduspeech-CS,POETRY,میرے عزیز دوست عزیز الحسن نے New York سے اپنا مجموعہ کلام متاع عزیز مجھے تحفے میں بھیجا۔,/kaggle/working/eval_audio/urduspeech-CS_00017.wav,7.425
+urduspeech-CS_00018,urduspeech-CS,PROSES,ہم اس کو publicity کے لیے اپنے قدیم ماڈلوں کے museum میں رکھیں گے۔,/kaggle/working/eval_audio/urduspeech-CS_00018.wav,4.489
+urduspeech-CS_00019,urduspeech-CS,ROADSIDE,"ٹھیک ہے it is an expression of your personality. ٹھیک ہے if you're wearing high heels, it's really hard. I appreciate this ladies جو",/kaggle/working/eval_audio/urduspeech-CS_00019.wav,6.784
+urduspeech-CS_00020,urduspeech-CS,VLOG,ٹھیک ہے اب ہم نے اس طرح سے لگایا and it's something like this اگر آپ یہ مجھ سے میک اپ کروانا چاہتے ہیں تو میں ڈیڑھ لاکھ charge کرتی ہوں اس طرح کے میک اپ کا۔ ٹھیک ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00020.wav,7.914
+urduspeech-CS_00021,urduspeech-CS,YOUTUBEREVIEWS,ہم نے دو گانے کیے ہم نے کیے فرحان سعید وہ بھی the part of the show,/kaggle/working/eval_audio/urduspeech-CS_00021.wav,3.838
+urduspeech-CS_00022,urduspeech-CS,COMEDYSHOW,ہاں آپ سے نا ایک چھوٹی سی request ہے,/kaggle/working/eval_audio/urduspeech-CS_00022.wav,2.396
+urduspeech-CS_00023,urduspeech-CS,DRAMA,نہیں بھئی وہ jewelry کے designs discuss کرنے کے لیے آ رہی ہیں۔ تمہارا ہونا ضروری ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00023.wav,4.38
+urduspeech-CS_00024,urduspeech-CS,FILM,چپکے سے میرے کان میں کہہ دے rejected,/kaggle/working/eval_audio/urduspeech-CS_00024.wav,2.818
+urduspeech-CS_00025,urduspeech-CS,INTERVIEWS,تو آئیے چلتے ہیں next planning پر So جی بالکل,/kaggle/working/eval_audio/urduspeech-CS_00025.wav,2.97
+urduspeech-CS_00026,urduspeech-CS,NEWS,phase one ہے لیکن نہ تو یہ کسی حکومت کی فتح ہے، نہ یہ کسی کوئی جماعت کی فتح ہے۔ یہ میں ضرور کہوں گا۔,/kaggle/working/eval_audio/urduspeech-CS_00026.wav,6.817
+urduspeech-CS_00027,urduspeech-CS,PODCAST,عمومی پہلا تو یہ ہے کہ what compelled you to come back? and دوسرا یہ کہ do you ever regret coming back?,/kaggle/working/eval_audio/urduspeech-CS_00027.wav,6.312
+urduspeech-CS_00028,urduspeech-CS,PROSES,بچے نے ان سب خطابات سے بے نیاز ہو کر ایک alarm clock کی شکل اختیار کر لی,/kaggle/working/eval_audio/urduspeech-CS_00028.wav,5.451
+urduspeech-CS_00029,urduspeech-CS,ROADSIDE,Okay guys تو میں آپ کو یہ دکھاتی ہوں کہ کینٹین پہ available کیا کیا ہے,/kaggle/working/eval_audio/urduspeech-CS_00029.wav,5.028
+urduspeech-CS_00030,urduspeech-CS,VLOG,کیونکہ ہم نے اتنے زیادہ وہ hello hello کے فلٹر لگا لیے ہیں کہ I don't think so یار اب میرا وہ کدھر گیا بیوٹی,/kaggle/working/eval_audio/urduspeech-CS_00030.wav,6.109
+urduspeech-CS_00031,urduspeech-CS,YOUTUBEREVIEWS,and I think it's a دو کنارے was 50 episodes 50 60 episodes. ہاں 50 60,/kaggle/working/eval_audio/urduspeech-CS_00031.wav,3.848
+urduspeech-CS_00032,urduspeech-CS,COMEDYSHOW,لوگ نہیں آ رہے اس فیلڈ میں، نہیں آ رہے تھے اور بہت عرصے کے بعد ایسا ہوا ہے کہ as an entertainer you have made your mark۔,/kaggle/working/eval_audio/urduspeech-CS_00032.wav,6.75
+urduspeech-CS_00033,urduspeech-CS,DRAMA,بھائی میں نے تو صرف ایک بات کہی تھی۔ تم اتنی گہرائی میں کیوں چلی جاتی ہو؟ میں تو چاہتا ہوں کہ شادی کے بعد میری بیوی صرف مجھے time دے۔,/kaggle/working/eval_audio/urduspeech-CS_00033.wav,7.7
+urduspeech-CS_00034,urduspeech-CS,FILM,اگر یہ کہا جائے کہ مریم digest کی ہیروئین ہے تو غلط نہ ہوگا,/kaggle/working/eval_audio/urduspeech-CS_00034.wav,3.51
+urduspeech-CS_00035,urduspeech-CS,INTERVIEWS,planning کے ساتھ یہ ہے دیکھو جب نئے کپڑے ملتے ہیں نا، جو آپ بناتے ہیں۔,/kaggle/working/eval_audio/urduspeech-CS_00035.wav,3.78
+urduspeech-CS_00036,urduspeech-CS,NEWS,"دبئی Air Show میں J F 17 Thunder کی دھوم, بھارتی pilots بھی J F 17 Thunder سے مرعوب.",/kaggle/working/eval_audio/urduspeech-CS_00036.wav,6.142
+urduspeech-CS_00037,urduspeech-CS,PODCAST,It's with any skill right? اگر آپ گلی میں بیٹنگ کرتے ہو اور آپ کو نہیں پتا textbook,/kaggle/working/eval_audio/urduspeech-CS_00037.wav,4.303
+urduspeech-CS_00038,urduspeech-CS,PROSES,آخر استاد مرحوم نے بتایا اور English Teacher کھول کر اس کی تصدیق بھی کرا دی,/kaggle/working/eval_audio/urduspeech-CS_00038.wav,5.451
+urduspeech-CS_00039,urduspeech-CS,ROADSIDE,But it's fine. کوئی بات نہیں,/kaggle/working/eval_audio/urduspeech-CS_00039.wav,2.16
+urduspeech-CS_00040,urduspeech-CS,VLOG,اور آج کا جو میرا eye makeup ہے وہ تھوڑا سا different ہوگا,/kaggle/working/eval_audio/urduspeech-CS_00040.wav,2.734
+urduspeech-CS_00041,urduspeech-CS,YOUTUBEREVIEWS,دیکھیں لڑکی کا impress ہونا حسن بڑا ایک,/kaggle/working/eval_audio/urduspeech-CS_00041.wav,2.447
+urduspeech-CS_00042,urduspeech-CS,COMEDYSHOW,اس نے ان کی photo سامنے لگا لی۔,/kaggle/working/eval_audio/urduspeech-CS_00042.wav,2.497
+urduspeech-CS_00043,urduspeech-CS,DRAMA,ہاں لیکن میں business minded بالکل نہیں ہوں,/kaggle/working/eval_audio/urduspeech-CS_00043.wav,2.26
+urduspeech-CS_00044,urduspeech-CS,FILM,کیا معنی رکھتا ہے گھر تم اوورسیز والوں کے لیے؟ Just wondering.,/kaggle/working/eval_audio/urduspeech-CS_00044.wav,3.476
+urduspeech-CS_00045,urduspeech-CS,INTERVIEWS,even دوپٹہ a plain سوٹ پہ آپ red پہ پہنیں کے ساتھ,/kaggle/working/eval_audio/urduspeech-CS_00045.wav,3.847
+urduspeech-CS_00046,urduspeech-CS,NEWS,کہ ہم جو غلط چیزیں ہیں ان کو خود ہی اپنے اوپر جو ہے وہ impose کر لیں اور ہم انہیں کہیں کہ جی ہم نے یہ نہیں ہونے دینا۔,/kaggle/working/eval_audio/urduspeech-CS_00046.wav,7.256
+urduspeech-CS_00047,urduspeech-CS,PODCAST,and اس میں صرف میں انسٹیٹیوشن کی بات نہیں کروں گا I also want to understand جو سٹوڈنٹ لیول کے اوپر,/kaggle/working/eval_audio/urduspeech-CS_00047.wav,4.185
+urduspeech-CS_00048,urduspeech-CS,PROSES,خان ایک درخواست انگریزی میں اس مضمون کی لکھ دیجیے کہ مجھے فورا ترقی دے کر مردان کا manager بنا دیا جائے,/kaggle/working/eval_audio/urduspeech-CS_00048.wav,7.847
+urduspeech-CS_00049,urduspeech-CS,ROADSIDE,کافی کچھ یہ کہ اگر پاکستان میں کچھ صحیح سے چل رہا ہے نا تو thanks to army,/kaggle/working/eval_audio/urduspeech-CS_00049.wav,4.252
+urduspeech-CS_00050,urduspeech-CS,VLOG,but اس کا ہر کیپ گھما ہوا ہے میرے سے ایسے یوز کر سکتی ہوں میں زیادہ تر اس کو,/kaggle/working/eval_audio/urduspeech-CS_00050.wav,4.624
+urduspeech-CS_00051,urduspeech-CS,YOUTUBEREVIEWS,because you and others around me thought کہ فلم کرنی بہت ضروری ہے,/kaggle/working/eval_audio/urduspeech-CS_00051.wav,4.067
+urduspeech-CS_00052,urduspeech-CS,COMEDYSHOW,آپ کو ایک ساتھ دیکھ کے بہت مزہ آ رہا ہے اور بڑا دل چاہ رہا ہے کہ آپ دو سو دو ڈھائی ہزار تو کریں یہ show,/kaggle/working/eval_audio/urduspeech-CS_00052.wav,6.379
+urduspeech-CS_00053,urduspeech-CS,DRAMA,چلو دیکھتے ہیں۔ اچھا تم یہ بتاؤ تم ابو کے ساتھ مل کر کام کر رہے ہو تمہیں اس میں interest ہے بھی یا نہیں؟ بس ایسے ہی,/kaggle/working/eval_audio/urduspeech-CS_00053.wav,8.78
+urduspeech-CS_00054,urduspeech-CS,FILM,I am fine امّی جی۔ پر یہ بتاؤ آپ نے جو تصویر بھیجی ہے وہ کس کی ہے؟ تیری ہیر کی۔ مذاق نہ کرو امّی جی۔,/kaggle/working/eval_audio/urduspeech-CS_00054.wav,9.838
+urduspeech-CS_00055,urduspeech-CS,INTERVIEWS,دیکھو نا ضروری نہیں ہے کہ بہت تھوپے ہوئے کپڑے ہوں آپ کی choice پہ ہے۔ آپ plain پہن لو jewelry سے کر لو۔,/kaggle/working/eval_audio/urduspeech-CS_00055.wav,6.531
+urduspeech-CS_00056,urduspeech-CS,NEWS,اتنا establish ہو گئی ہے کہ لوگ نہیں گڑبڑ کریں گے۔ یا کوئی چڑیا جسے کہتے ہیں نا پر نہیں مارے گی۔ اور دوسری ایک اور چیز مطلب تو جو legislation ہے,/kaggle/working/eval_audio/urduspeech-CS_00056.wav,7.77
+urduspeech-CS_00057,urduspeech-CS,PODCAST,Right. But for a lot of people obviously جب وہ پڑھائی کے لیے جاتے ہیں۔ I was speaking to a few people recently اور وہ,/kaggle/working/eval_audio/urduspeech-CS_00057.wav,6.581
+urduspeech-CS_00058,urduspeech-CS,PROSES,بیچ بیچ میں yes yes اور please please بھی کہتے جاتے تھے,/kaggle/working/eval_audio/urduspeech-CS_00058.wav,4.573
+urduspeech-CS_00059,urduspeech-CS,ROADSIDE,جو اچھا ہوا on the spot تو وہی اچھا ہوتا ہے,/kaggle/working/eval_audio/urduspeech-CS_00059.wav,3.78
+urduspeech-CS_00060,urduspeech-CS,VLOG,ٹارٹ کا کنسیلر ہے اس کا شیڈ ہے light medium sand. کنسیلر میں تھوڑا ویسے کبھی کبھی لگاتی ہوں but کوشش کریں گے کہ تھوڑا بہت ہی کنسیلر لگے,/kaggle/working/eval_audio/urduspeech-CS_00060.wav,9.872
+urduspeech-CS_00061,urduspeech-CS,YOUTUBEREVIEWS,اور کہانی تو ایک طرف، جو اس کی ایگزیکیوشن ہے، وہ بڑی کنٹمپریری ہے۔ a lot of check marks there. So when,/kaggle/working/eval_audio/urduspeech-CS_00061.wav,7.645
+urduspeech-CS_00062,urduspeech-CS,COMEDYSHOW,triplet چاہیے تھے۔ اس طرح کیسے ہوگا؟ آپ یہ کوئی طریقہ؟ دونوں ہاتھوں سے تالی نہیں بجتی ہے بھائی اپنی بیگم سے بات کریں آپ۔,/kaggle/working/eval_audio/urduspeech-CS_00062.wav,5.636
+urduspeech-CS_00063,urduspeech-CS,DRAMA,میں نے کبھی سوچا نہیں اس بارے میں۔ ایک بنا بنایا setup مل گیا۔ بس اسے چلا رہا ہوں۔ اگر کوئی گڑبڑ ہوتی بھی ہے تو ابو ہیں سنبھالنے کے لیے۔,/kaggle/working/eval_audio/urduspeech-CS_00063.wav,9.46
+urduspeech-CS_00064,urduspeech-CS,FILM,Ready? چلو,/kaggle/working/eval_audio/urduspeech-CS_00064.wav,2.008
+urduspeech-CS_00065,urduspeech-CS,INTERVIEWS,جس جو اسکول میں جاتا ہے اس کا کرائیٹیریا یہی ہے کہ seven years میں وہ two class لیتے ہیں,/kaggle/working/eval_audio/urduspeech-CS_00065.wav,5.062
+urduspeech-CS_00066,urduspeech-CS,NEWS,اقدام، عالمی قانون اور اقوام متحدہ کے تقدس کی خلاف ورزی قرار۔ عالمی برادری سے پائیدار funding کی فوری اپیل۔,/kaggle/working/eval_audio/urduspeech-CS_00066.wav,7.442
+urduspeech-CS_00067,urduspeech-CS,PODCAST,اہ اس کو آپ اب meaning نکالنے کے لیے آپ بات کریں گے تو یار اب زمانہ مجھ کو مٹاتا ہے کس لیے میں حرف مقرر نہیں ہوں مٹ ہی جاؤں گا افسوس,/kaggle/working/eval_audio/urduspeech-CS_00067.wav,8.134
+urduspeech-CS_00068,urduspeech-CS,PROSES,boy scout کی طرح روزانہ کم از کم ایک نیکی علی الاعلان کرتے۔,/kaggle/working/eval_audio/urduspeech-CS_00068.wav,4.928
+urduspeech-CS_00069,urduspeech-CS,ROADSIDE,So مطلب یہ ہے کہ unity کی عوام بہت زیادہ ترسی ہوئی ہے,/kaggle/working/eval_audio/urduspeech-CS_00069.wav,3.493
+urduspeech-CS_00070,urduspeech-CS,VLOG,نکل اؤ اور یہ میری پراڈکٹ نہ ختم ہوئی ہوئی ہے کیونکہ یہ میری نا most favorite products ہیں اور وہ میں اتنا لگاتی ہوں کہ وہ,/kaggle/working/eval_audio/urduspeech-CS_00070.wav,6.598
+urduspeech-CS_00071,urduspeech-CS,YOUTUBEREVIEWS,اگر آپ جم ہاں جم چلے جائیں بلال بھی جم جاتا ہے I don't think بلال کی jawline ہے,/kaggle/working/eval_audio/urduspeech-CS_00071.wav,4.269
+urduspeech-CS_00072,urduspeech-CS,COMEDYSHOW,میڈم واہ یہ لا تو آپ نے اچھا۔ میڈم مسرت thank you so much for being on حسنا منا ہے۔ آپ جب بھی آتی ہیں شو میں ایسا لگتا ہے کہ like گھر پہ بیٹھ کے بات کر رہے ہیں۔,/kaggle/working/eval_audio/urduspeech-CS_00072.wav,7.56
+urduspeech-CS_00073,urduspeech-CS,DRAMA,تمہاری ماں کا رویہ بہت reserve سا ہے جیسے وہ مجھے پسند نہیں کرتیں۔,/kaggle/working/eval_audio/urduspeech-CS_00073.wav,4.2
+urduspeech-CS_00074,urduspeech-CS,FILM,ایک انتہائی خوبصورت کل۔ کبھی کبھی تو مجھے خود سمجھ میں نہیں آتا یہ میرے ساتھ کیا کر رہی ہے۔ یقینا میری good looks کی وجہ سے۔,/kaggle/working/eval_audio/urduspeech-CS_00074.wav,7.678
+urduspeech-CS_00075,urduspeech-CS,INTERVIEWS,گرمیوں کی شادی کے لئے waterproof والا mascara,/kaggle/working/eval_audio/urduspeech-CS_00075.wav,2.835
+urduspeech-CS_00076,urduspeech-CS,NEWS,شرمندگی کا باعث ہے کہ ان میں سے نو بچے صوبہ سندھ میں ہیں جو affect ہوئے ہیں پولیو سے۔,/kaggle/working/eval_audio/urduspeech-CS_00076.wav,5.248
+urduspeech-CS_00077,urduspeech-CS,PODCAST,ٹھیک ہے۔ اب یہ again اتنا باریک joke ہے، میری لیلیٰ یعنی میری لے لیں اور منوں دے دیں۔,/kaggle/working/eval_audio/urduspeech-CS_00077.wav,7.138
+urduspeech-CS_00078,urduspeech-CS,PROSES,جلا کر بولے تو پھر یہ warning دے دیجئے کہ میں Spanish Civil War میں چلا جاؤں گا۔,/kaggle/working/eval_audio/urduspeech-CS_00078.wav,4.54
+urduspeech-CS_00079,urduspeech-CS,ROADSIDE,جسے تین طرف سے پہاڑ اور ایک طرف سے شہر touch ہوتا ہے,/kaggle/working/eval_audio/urduspeech-CS_00079.wav,4.405
+urduspeech-CS_00080,urduspeech-CS,VLOG,اور concealer لگانے کی ایک,/kaggle/working/eval_audio/urduspeech-CS_00080.wav,2.143
+urduspeech-CS_00081,urduspeech-CS,YOUTUBEREVIEWS,ہے نا کیونکہ initially it was just Coke studio types and like you know,/kaggle/working/eval_audio/urduspeech-CS_00081.wav,3.46
+urduspeech-CS_00082,urduspeech-CS,COMEDYSHOW,دیکھیں دیکھیں میں تو ایک character actor ہوں,/kaggle/working/eval_audio/urduspeech-CS_00082.wav,2.7
+urduspeech-CS_00083,urduspeech-CS,DRAMA,کافی concentration کا کام ہے۔ ایک ایک second کا حساب کتاب رکھنا پڑتا ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00083.wav,3.58
+urduspeech-CS_00084,urduspeech-CS,FILM,ہاں ٹھیک ہے، آؤ۔ سب آ جاؤ۔ ثنا، عارض، everyone just come,/kaggle/working/eval_audio/urduspeech-CS_00084.wav,3.409
+urduspeech-CS_00085,urduspeech-CS,INTERVIEWS,Like ہر ماں ماں ہوتی ہی ہے,/kaggle/working/eval_audio/urduspeech-CS_00085.wav,2.43
+urduspeech-CS_00086,urduspeech-CS,NEWS,دیکھیے یقیناً cultural activities اور آپ کہتے ہیں کہ مطلب جتنی بھی ہو کم ہو، مجھے تو افسوس یہ ہے کہ ہوتی نہیں ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00086.wav,7.83
+urduspeech-CS_00087,urduspeech-CS,PODCAST,but not like خیر I mean in a world where you have the gold,/kaggle/working/eval_audio/urduspeech-CS_00087.wav,4.033
+urduspeech-CS_00088,urduspeech-CS,PROSES,اور اس کے بدلے میں سالِ رواں کے model کی بڑی نئی car تمہیں پیش کریں گے,/kaggle/working/eval_audio/urduspeech-CS_00088.wav,5.332
+urduspeech-CS_00089,urduspeech-CS,ROADSIDE,اور پھر میں vlog بناتی ہوں اور آپ کو باقی کی ساری چیزیں دکھاتی ہوں۔,/kaggle/working/eval_audio/urduspeech-CS_00089.wav,3.932
+urduspeech-CS_00090,urduspeech-CS,VLOG,میک اپ کے اندر گلو ہو میں اب کیا ہی کہوں۔ I can die for this type of glow. اب ہم لوگ کیا کریں گے as we know اب مجھے please,/kaggle/working/eval_audio/urduspeech-CS_00090.wav,9.231
+urduspeech-CS_00091,urduspeech-CS,YOUTUBEREVIEWS,کیسی بے بسی ہے تو I have to say that عاصم نے وہ ویسے ہی بڑا زبردست گایا ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00091.wav,6.902
+urduspeech-CS_00092,urduspeech-CS,COMEDYSHOW,بہت rare ہوتا ہے لیکن وہ کیونکہ anesthesia والوں کے بارے میں تھوڑا مشہور ہوتا ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00092.wav,6.159
+urduspeech-CS_00093,urduspeech-CS,DRAMA,عاصم تم please چلے جاؤ تمہیں آرام کی ضرورت ہے۔ میں اس وقت کوئی بحث نہیں کروں گی تمہارے ساتھ۔,/kaggle/working/eval_audio/urduspeech-CS_00093.wav,8.36
+urduspeech-CS_00094,urduspeech-CS,FILM,تو حسب نسب لڑکے کا brand ہوتا ہے,/kaggle/working/eval_audio/urduspeech-CS_00094.wav,2.446
+urduspeech-CS_00095,urduspeech-CS,INTERVIEWS,Okay تو دوپٹے اوڑھ کے میں آرام سے پہنیں گے۔,/kaggle/working/eval_audio/urduspeech-CS_00095.wav,2.903
+urduspeech-CS_00096,urduspeech-CS,NEWS,"شو میں JF-17 Thunder Block 3, سپر مشاق نمائش کے لیے پیش",/kaggle/working/eval_audio/urduspeech-CS_00096.wav,4.556
+urduspeech-CS_00097,urduspeech-CS,PODCAST,ویسے اردو شاعری میں hmm آپ نے تو بہت زیادہ مجھ سے زیادہ پڑھی ہے، عورت ایک بڑی central theme ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00097.wav,5.484
+urduspeech-CS_00098,urduspeech-CS,PROSES,فرمایا میں نے اپنے غصے کو control کیا۔,/kaggle/working/eval_audio/urduspeech-CS_00098.wav,2.599
+urduspeech-CS_00099,urduspeech-CS,ROADSIDE,مجھے specially University of Lahore کے students بڑے اچھے لگے ہیں، specially لڑکیاں مجھے بڑی اچھی لگی ہیں، ماشاءاللہ بڑی خوبصورت لڑکیاں۔,/kaggle/working/eval_audio/urduspeech-CS_00099.wav,6.176
+urduspeech-CS_00100,urduspeech-CS,VLOG,اور concealer میں میں use کر رہی ہوں یہ,/kaggle/working/eval_audio/urduspeech-CS_00100.wav,2.7
+urduspeech-CS_00101,urduspeech-CS,YOUTUBEREVIEWS,رادھا کی بات ہو رہی ہے۔ لیکن رادھا عظمیٰ بہت آپ deep ہمیں لے گئے۔,/kaggle/working/eval_audio/urduspeech-CS_00101.wav,3.966
+urduspeech-CS_00102,urduspeech-CS,COMEDYSHOW,تم نے اپنے لیے پاکستانی لڑکی کیوں choose کر رکھی ہے؟,/kaggle/working/eval_audio/urduspeech-CS_00102.wav,2.801
+urduspeech-CS_00103,urduspeech-CS,DRAMA,اچھا تمہیں میری بات بری لگی؟ I'm sorry,/kaggle/working/eval_audio/urduspeech-CS_00103.wav,2.48
+urduspeech-CS_00104,urduspeech-CS,FILM,نہیں بابا برفباریاں تو نہیں تھیں آپ نے ڈائیلاگ change کیا ہے,/kaggle/working/eval_audio/urduspeech-CS_00104.wav,3.155
+urduspeech-CS_00105,urduspeech-CS,INTERVIEWS,یہ آپ نے یہ پہنی پینٹ، ٹھیک ہے؟ پینٹس پہنی اسپیشلی۔ This one.,/kaggle/working/eval_audio/urduspeech-CS_00105.wav,3.476
+urduspeech-CS_00106,urduspeech-CS,NEWS,رپورٹ میں کہا Tax to GDP تناسب میں کمی بدعنوانی کے خطرات کی علامت ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00106.wav,5.316
+urduspeech-CS_00107,urduspeech-CS,PODCAST,I I get کہ وہ different نہیں ہیں but in terms of وہ جو depth والی ہم بات کر رہے تھے۔,/kaggle/working/eval_audio/urduspeech-CS_00107.wav,6.835
+urduspeech-CS_00108,urduspeech-CS,PROSES,مگر لنڈا بازار جانے سے پہلے عسکری صاحب نے Government College کا رخ کیا اور مجھے آفتاب احمد خاں سے ملوایا۔,/kaggle/working/eval_audio/urduspeech-CS_00108.wav,7.071
+urduspeech-CS_00109,urduspeech-CS,ROADSIDE,یار اٹھنا اٹھانا سب اپنی جگہ لیکن ایک چیز سیکھی ہے کہ جی پی اے سے یہاں پہ کوئی کام نہیں ہوتا۔ بندے میں skill ہونی چاہیے۔ اسی سے آگے ملتا ہے۔,/kaggle/working/eval_audio/urduspeech-CS_00109.wav,7.577
+urduspeech-CS_00110,urduspeech-CS,VLOG,میں use کروں گی یہ Huda Beauty کی Empowered palette. اس کے shades مجھے بہت اچھے لگتے ہیں. so سب سے پہلے ہم لوگ use کریں گے the lightest shade.,/kaggle/working/eval_audio/urduspeech-CS_00110.wav,8.809
+urduspeech-CS_00111,urduspeech-CS,YOUTUBEREVIEWS,اور جناب حسن آپ کو تھوڑی میری redness لگ رہی ہے چہرے پہ؟ شاید نہیں لگ رہی۔,/kaggle/working/eval_audio/urduspeech-CS_00111.wav,4.624
+urduspeech-CS_00112,urduspeech-CS,COMEDYSHOW,Fan moments تو ہوتے ہی ہیں کہ بھائی آپ گئے بہت لاکھوں لوگ بیٹھے ہیں آپ کے لئے تالیاں بجا رہے ہیں کھڑے ہو رہے ہیں کبھی کبھی weird,/kaggle/working/eval_audio/urduspeech-CS_00112.wav,6.092
+urduspeech-CS_00113,urduspeech-CS,DRAMA,تو تم نے بتول سے شادی کا کیوں نہیں سوچا؟ اگر تمہاری اس سے اتنی understanding تھی۔,/kaggle/working/eval_audio/urduspeech-CS_00113.wav,4.52
+urduspeech-CS_00114,urduspeech-CS,FILM,ہاں ہاں وہ تو پتہ ہی ہے मुझे [chuckles],/kaggle/working/eval_audio/urduspeech-CS_00114.wav,2.92
+urduspeech-CS_00115,urduspeech-CS,INTERVIEWS,اچھا آئیڈیا ہے کہ ایک تُرپائی کے اندر ایک پتلی سی زنجیر ڈال دی Good idea ہاں تو یہ آپ کا ایک fall بہت اچھا آپ کو ملا۔ ورنہ آپ موٹا کپڑا لگاتے ہیں کہ lining کے نیچے سے لگا بالکل بالکل۔,/kaggle/working/eval_audio/urduspeech-CS_00115.wav,11.128
+urduspeech-CS_00116,urduspeech-CS,NEWS,بسنت جو ہے وہ منائی جائے گی۔ In fact,/kaggle/working/eval_audio/urduspeech-CS_00116.wav,2.48
+urduspeech-CS_00117,urduspeech-CS,PODCAST,نہیں تو جا سکتے ہیں۔ ایک تو میرے پر تو یہ restriction بھی تھی نا,/kaggle/working/eval_audio/urduspeech-CS_00117.wav,2.521
+urduspeech-CS_00118,urduspeech-CS,PROSES,جس کا ایک ثبوت ان کی انیس سو ستائیس model کی Ford car تھی,/kaggle/working/eval_audio/urduspeech-CS_00118.wav,5.231
+urduspeech-CS_00119,urduspeech-CS,ROADSIDE,experience کا میں classes لوں تو experience ہوگا,/kaggle/working/eval_audio/urduspeech-CS_00119.wav,2.464
+urduspeech-CS_00120,urduspeech-CS,VLOG,تو ہم اس کو بھی پہلے کیا کریں گے؟ settle کریں گے۔,/kaggle/working/eval_audio/urduspeech-CS_00120.wav,2.295
+urduspeech-CS_00121,urduspeech-CS,YOUTUBEREVIEWS,Why is it such a rarity? یہ ایسا کیوں ہے کہ یار کہ یہ اتنی بڑی چیز ہو گی کہ میں آپ سے انٹرویو میں یہ سوال پوچھوں۔,/kaggle/working/eval_audio/urduspeech-CS_00121.wav,5.367
+urduspeech-CS_00122,urduspeech-CS,COMEDYSHOW,آپ سنبھالیں گے اب economy ہماری۔ ادھر کا لیا، ادھر لگا دیا۔,/kaggle/working/eval_audio/urduspeech-CS_00122.wav,2.953
+urduspeech-CS_00123,urduspeech-CS,DRAMA,آج ہم کھانے پر invite کر رہے ہیں میرا بالکل mood نہیں ہو رہا,/kaggle/working/eval_audio/urduspeech-CS_00123.wav,2.92
+urduspeech-CS_00124,urduspeech-CS,FILM,میری پیاری ماما کا face اڑ گیا ہے۔ جب ماما ہی نہیں رہیں تو face کا کیا کرنا؟,/kaggle/working/eval_audio/urduspeech-CS_00124.wav,5.164
+urduspeech-CS_00125,urduspeech-CS,INTERVIEWS,اور malls ملنا مشکل ہوتا ہے,/kaggle/working/eval_audio/urduspeech-CS_00125.wav,2.717
+urduspeech-CS_00126,urduspeech-CS,NEWS,معرکہ حق کے فاتح Air Chief کی Dubai Air Show میں شرکت۔ Air Chief Marshal ظہیر احمد بابر سدھو کی دوست ملکوں کی فضائی افواج کے سربراہان سے ملاقاتیں۔,/kaggle/working/eval_audio/urduspeech-CS_00126.wav,9.535
+urduspeech-CS_00127,urduspeech-CS,PODCAST,In fact فارسی میں جو ہے نا وہ اور زیادہ آسان ہے کیونکہ فارسی میں gender نہیں ہے,/kaggle/working/eval_audio/urduspeech-CS_00127.wav,3.679
+urduspeech-CS_00128,urduspeech-CS,PROSES,پشتو، ہندکو، پنجابی، فارسی، اردو روانی سے بولتے اور ایک زبان سے دوسری زبان میں اس چابک دستی سے gear بدلتے کہ سننے والے کو خبر بھی نہ ہوتی۔,/kaggle/working/eval_audio/urduspeech-CS_00128.wav,10.648
+urduspeech-CS_00129,urduspeech-CS,ROADSIDE,یو ای ٹی کے creepers جو لڑکے لڑکیاں کو جو یعنی ساتھ نہیں دیکھ سکتے mostly یہاں پر مطلب ہاسٹل میں جب بھی بندہ پڑھنے لگے تو آگے کوئی نہ کوئی student آ جاتا ہے کوئی نہ کوئی دوست یار آ جاتا ہے,/kaggle/working/eval_audio/urduspeech-CS_00129.wav,9.552
+urduspeech-CS_00130,urduspeech-CS,VLOG,اور پتا ہے وہ لگانے کی ایک ٹیکنیک ہے کہ آپ نے اس کو ایسے ایسے کرنا ہے۔ not like this ٹھیک ہے تو وہ اسی لیے ہاتھ تھک جاتا ہے sometime,/kaggle/working/eval_audio/urduspeech-CS_00130.wav,6.446
+urduspeech-CS_00131,urduspeech-CS,YOUTUBEREVIEWS,کیونکہ یہ overall aesthetic میں بھی اچھا لگنا چاہیئے.,/kaggle/working/eval_audio/urduspeech-CS_00131.wav,2.599
+urduspeech-CS_00132,urduspeech-CS,COMEDYSHOW,یہ تو اب پرانی बातें हैं کہ جن के ہاں लड़कियां ہی होती रहती हैं यह بھوسا रखते ہیں अच्छी खबर वाली जी اس کے बाद लड़का होता ہے جی تو عمران شاہ भी यह believe کرتے थे,/kaggle/working/eval_audio/urduspeech-CS_00132.wav,8.1
+urduspeech-CS_00133,urduspeech-CS,DRAMA,بہت سی expectations جو مجھ سے کی گئی تھیں وہ تمہیں پوری کرنی پڑتی ہوں گی۔ میرے یہاں نہ ہونے کی وجہ سے۔,/kaggle/working/eval_audio/urduspeech-CS_00133.wav,5.86
+urduspeech-CS_00134,urduspeech-CS,FILM,انگلینڈ میں پڑھتا تھا میرے ساتھ۔ ہمم۔ محبت ہو گئی؟ محبت نہیں بیبو جی۔ Understanding. ہٹ۔,/kaggle/working/eval_audio/urduspeech-CS_00134.wav,8.084
+urduspeech-CS_00135,urduspeech-CS,INTERVIEWS,نہیں آپ کو ڈیڑھ ڈیڑھ سال پہلے ہال کی بکنگ کرانی پڑتی ہے نا exactly shopping,/kaggle/working/eval_audio/urduspeech-CS_00135.wav,3.898
+urduspeech-CS_00136,urduspeech-CS,PODCAST,But جس وجہ سے he is considered a great writer is کہ وہ بڑے نہ کوئی ایک heavy سا شعر آ جائے گا بیچ میں۔,/kaggle/working/eval_audio/urduspeech-CS_00136.wav,5.4
+urduspeech-CS_00137,urduspeech-CS,PROSES,Empress Market سے خود دیکھ بھال کر ناطق و بالغ مرغا خرید کر لاتے۔,/kaggle/working/eval_audio/urduspeech-CS_00137.wav,5.637
+urduspeech-CS_00138,urduspeech-CS,ROADSIDE,"we want to fit in. Yeah, that's why even though crowd میں شامل ہونے کے لیے they kill us and they hurt us, we would still do it.",/kaggle/working/eval_audio/urduspeech-CS_00138.wav,5.754
+urduspeech-CS_00139,urduspeech-CS,VLOG,I will try کہ تھوڑا nose پہ بھی لگے۔,/kaggle/working/eval_audio/urduspeech-CS_00139.wav,2.717
+urduspeech-CS_00140,urduspeech-CS,YOUTUBEREVIEWS,اور ابھی تک جتنا میں نے دیکھا ہے comment section میں بھی میں دیکھ رہا ہوں کامیار کے actions کو کوئی بھی justify نہیں کر رہا کہ یار وہ صحیح کر رہا ہے,/kaggle/working/eval_audio/urduspeech-CS_00140.wav,8.134
+urduspeech-CS_00141,urduspeech-CS,COMEDYSHOW,بات کرنا چاہتا ہوں فون نمبر دو، فون نمبر دو، فون نمبر دو کیونکہ it's my life,/kaggle/working/eval_audio/urduspeech-CS_00141.wav,7.205
+urduspeech-CS_00142,urduspeech-CS,DRAMA,کس کا phone تھا؟,/kaggle/working/eval_audio/urduspeech-CS_00142.wav,1.0
+urduspeech-CS_00143,urduspeech-CS,FILM,دیکھیں میں تو آپ کے سامنے کھڑی ہوں۔ In front of you. آنکھیں دیکھو میری۔,/kaggle/working/eval_audio/urduspeech-CS_00143.wav,3.442
+urduspeech-CS_00144,urduspeech-CS,INTERVIEWS,یہ موتیوں کا کام کر دیا اس کی finishing دے دی مطلب بہت کام ہر جگہ detailing دی ہوئی ہے detailing کتنی اچھی دی ہے نا میں نے دیکھا ہے اندر سے وہ لائننگ بھی,/kaggle/working/eval_audio/urduspeech-CS_00144.wav,8.488
+urduspeech-CS_00145,urduspeech-CS,PODCAST,ہاں Okay ہاں ہمارے نہیں آ رہے کوئی وہاں کوئی نہیں بہت ہاں ایسے کیسے,/kaggle/working/eval_audio/urduspeech-CS_00145.wav,5.906
+urduspeech-CS_00146,urduspeech-CS,PROSES,میں نے کہا یہ دھمکی تو پڑوسی کو دہلا سکتی ہے، انگریز General Manager اس سے کیا خوف کھائے گا,/kaggle/working/eval_audio/urduspeech-CS_00146.wav,5.855
+urduspeech-CS_00147,urduspeech-CS,ROADSIDE,ناس نے تو first of all تھوڑی سی گالیاں سکھا دی ہیں تھوڑی سی پنجابی گالیاں because میں کراچی کی ہوں۔,/kaggle/working/eval_audio/urduspeech-CS_00147.wav,6.16
+urduspeech-CS_00148,urduspeech-CS,VLOG,سب سے بڑی جو game ہوتی ہے نا,/kaggle/working/eval_audio/urduspeech-CS_00148.wav,2.227
+urduspeech-CS_00149,urduspeech-CS,YOUTUBEREVIEWS,چاہیے ہوتا ہے کچھ لوگوں کو، آپ کی میموری شارپ ہے۔ ہم لوگ بہت اولڈ لوگوں کو نہیں نہیں نہیں میرے خیال with them,/kaggle/working/eval_audio/urduspeech-CS_00149.wav,6.918
+urduspeech-Std_00150,urduspeech-Std,COMEDYSHOW,ہاں اداکاری کر رہے ہیں، جوک مارنے کی کوشش کر رہے ہیں، سارے لوگ سارے کمیڈین ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00150.wav,4.32
+urduspeech-Std_00151,urduspeech-Std,DRAMA,جتنی مصروف رہو گی اتنا ہی ٹھیک رہے گا. نہیں تو گھر پہ بیٹھ کر اور زیادہ پریشان ہوتی رہو گی.,/kaggle/working/eval_audio/urduspeech-Std_00151.wav,4.92
+urduspeech-Std_00152,urduspeech-Std,FILM,کے دس سال میں ہوگا تیرا ایم اے. جی بابا جی,/kaggle/working/eval_audio/urduspeech-Std_00152.wav,3.561
+urduspeech-Std_00153,urduspeech-Std,INTERVIEWS,جس کی رومالی لمبی ہوتی ہے آپ پہنیں اور آپ کا ٹراؤزر دکھنا چاہیے۔ اب اس کے اوپر میں نے یہ جیکٹ کر لیا ہے خالی۔,/kaggle/working/eval_audio/urduspeech-Std_00153.wav,7.382
+urduspeech-Std_00154,urduspeech-Std,NEWS,چیف جسٹس آصف سعید کھوسہ کی زیر صدارت عدالتی اصلاحات پر,/kaggle/working/eval_audio/urduspeech-Std_00154.wav,3.527
+urduspeech-Std_00155,urduspeech-Std,PODCAST,مطلب ناپا سے ہو گیا نا معاملہ ناپا میں,/kaggle/working/eval_audio/urduspeech-Std_00155.wav,3.172
+urduspeech-Std_00156,urduspeech-Std,POETRY,میں مشتِ خاک سہی تیرے کارواں کی ہوں,/kaggle/working/eval_audio/urduspeech-Std_00156.wav,2.919
+urduspeech-Std_00157,urduspeech-Std,PROSES,لیکن چاکسو کی یاد سے ایک لحظہ غافل نہیں رہے۔,/kaggle/working/eval_audio/urduspeech-Std_00157.wav,3.442
+urduspeech-Std_00158,urduspeech-Std,ROADSIDE,کیونکہ ان ڈین پہ جانا الاؤ نہیں ہے نا گارڈ روک لیتا ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00158.wav,2.851
+urduspeech-Std_00159,urduspeech-Std,VLOG,کہ کس طرح آپ اپنے میک اپ کو بلینڈ کرتے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00159.wav,2.447
+urduspeech-Std_00160,urduspeech-Std,YOUTUBEREVIEWS,دوسری چیز یہ ہے کہ جب اہ ایسا کوئی,/kaggle/working/eval_audio/urduspeech-Std_00160.wav,3.51
+urduspeech-Std_00161,urduspeech-Std,COMEDYSHOW,یار کیوں پکارے تجھے کسی نے کبھی نہیں بولنے تو کیوں ترستا ہے تو,/kaggle/working/eval_audio/urduspeech-Std_00161.wav,3.544
+urduspeech-Std_00162,urduspeech-Std,DRAMA,کچھ کرنے کے بعد کچھ سننا تو پڑتا ہی ہے۔ خدا حافظ۔,/kaggle/working/eval_audio/urduspeech-Std_00162.wav,6.12
+urduspeech-Std_00163,urduspeech-Std,FILM,میری ماں کہا کرتی تھی کہ بیٹا جب میں چلی جاؤں گی نا تو پھر تمہاری زندگی میں کوئی آئے گا جو تجھے مجھ سے زیادہ چاہے گا۔,/kaggle/working/eval_audio/urduspeech-Std_00163.wav,6.986
+urduspeech-Std_00164,urduspeech-Std,INTERVIEWS,یہ جب اوپر نہ آ جائے یہ چوڑا کپڑا ہے۔ اب میں نے اس کو کم کروایا۔ ٹھیک ہے؟,/kaggle/working/eval_audio/urduspeech-Std_00164.wav,5.839
+urduspeech-Std_00165,urduspeech-Std,NEWS,انوارالحق کی تقریر میں معرکہ حق کا حوالہ دیا گیا,/kaggle/working/eval_audio/urduspeech-Std_00165.wav,3.155
+urduspeech-Std_00166,urduspeech-Std,PODCAST,نہیں وہ تو جو شاعر اور قوال ہیں,/kaggle/working/eval_audio/urduspeech-Std_00166.wav,2.92
+urduspeech-Std_00167,urduspeech-Std,POETRY,کسی نے بات کی تھی ہنس کے شاید,/kaggle/working/eval_audio/urduspeech-Std_00167.wav,2.363
+urduspeech-Std_00168,urduspeech-Std,PROSES,شرارہ بدن، چوڑا ہاڑ,/kaggle/working/eval_audio/urduspeech-Std_00168.wav,2.397
+urduspeech-Std_00169,urduspeech-Std,ROADSIDE,میں اور کسی میں نہیں. یار کلاس ہے. یار نسٹ والے مرد ہوتے ہیں، سمجھ رہے ہو نا آپ؟ مرد ہوں مرد.,/kaggle/working/eval_audio/urduspeech-Std_00169.wav,7.88
+urduspeech-Std_00170,urduspeech-Std,VLOG,یہ بھی لگا ہونا چاہیے وہ بھی لگا ہونا چاہیے,/kaggle/working/eval_audio/urduspeech-Std_00170.wav,2.261
+urduspeech-Std_00171,urduspeech-Std,YOUTUBEREVIEWS,کون ہی مار کے یار ہم غور سے دیکھتے ہیں ہم ڈرامہ ایسے نہیں بیٹھے ہوئے یار یہاں پہ ہم بڑے غور سے چشمے لگا کے اپنے ڈرامہ کو دیکھتے ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00171.wav,7.61
+urduspeech-Std_00172,urduspeech-Std,COMEDYSHOW,اور نیچے آ تیرے اوپر بھروسہ نہیں پچھلی بار بھی مہمان کے اوپر اوپر سے تھوکیں پھینک رہا تھا بدتمیز آدمی۔,/kaggle/working/eval_audio/urduspeech-Std_00172.wav,4.573
+urduspeech-Std_00173,urduspeech-Std,DRAMA,امی آپ کی ساری باتوں سے صرف ایک ہی نتیجہ نکلتا ہے کہ آج کے دور میں بھی لڑکی اپنی مرضی سے ہاں یا نہ نہیں کر سکتی؟,/kaggle/working/eval_audio/urduspeech-Std_00173.wav,6.5
+urduspeech-Std_00174,urduspeech-Std,FILM,آرام سے آپ بھی چلے جائیں نا ساتھ میں,/kaggle/working/eval_audio/urduspeech-Std_00174.wav,2.109
+urduspeech-Std_00175,urduspeech-Std,INTERVIEWS,USA مسکرائی ہے is وعدو آیا ہے,/kaggle/working/eval_audio/urduspeech-Std_00175.wav,4.927
+urduspeech-Std_00176,urduspeech-Std,NEWS,ہم ہر کچھ مہینوں بعد,/kaggle/working/eval_audio/urduspeech-Std_00176.wav,2.193
+urduspeech-Std_00177,urduspeech-Std,PODCAST,اور بھی بہت سارے اشعار بہت اچھے ہیں مجھے تو بہت اچھے لگتے ہیں۔ لیکن,/kaggle/working/eval_audio/urduspeech-Std_00177.wav,3.071
+urduspeech-Std_00178,urduspeech-Std,POETRY,سو ہیں آزاد فکرِ آشیاں سے,/kaggle/working/eval_audio/urduspeech-Std_00178.wav,2.75
+urduspeech-Std_00179,urduspeech-Std,PROSES,ہاں انگریزی کی لیاقت جو انہوں نے از خود پیدا کی تھی اس پر راقم کو بھی حیرت ہوتی تھی,/kaggle/working/eval_audio/urduspeech-Std_00179.wav,5.535
+urduspeech-Std_00180,urduspeech-Std,ROADSIDE,وہی نہیں ہے۔ وہ ہے ہی نہیں۔ نظر ہی نہیں آتا کہیں پہ۔,/kaggle/working/eval_audio/urduspeech-Std_00180.wav,3.747
+urduspeech-Std_00181,urduspeech-Std,VLOG,ڈھاپ ڈھاپ ڈھاپ کر کے لاک کریں,/kaggle/working/eval_audio/urduspeech-Std_00181.wav,2.008
+urduspeech-Std_00182,urduspeech-Std,YOUTUBEREVIEWS,اس اس کردار کے لیے کوئی بہت بڑی بات نہیں ہے ہمارے لیے بہت بڑی بات ہے,/kaggle/working/eval_audio/urduspeech-Std_00182.wav,3.585
+urduspeech-Std_00183,urduspeech-Std,COMEDYSHOW,اچھا ہاں یہ بتائیں آپ، آپ کا فہد مصطفیٰ بھی ہیں آپ کے بیٹے، عماد عرفانی، آپس میں نہیں ملتے آپ تینوں؟,/kaggle/working/eval_audio/urduspeech-Std_00183.wav,5.569
+urduspeech-Std_00184,urduspeech-Std,DRAMA,یہ تمہارے بات کرنے کا طریقہ ہے؟ کتنی بے عزتی ہوئی ہے میری۔,/kaggle/working/eval_audio/urduspeech-Std_00184.wav,3.96
+urduspeech-Std_00185,urduspeech-Std,FILM,تو آپ نے کہا تھا ابھی رکیں گے۔ غم کھایا کر شفیق احمد۔,/kaggle/working/eval_audio/urduspeech-Std_00185.wav,4.218
+urduspeech-Std_00186,urduspeech-Std,INTERVIEWS,نہیں نہیں کیوں ماشاءاللہ پاس ہو تم,/kaggle/working/eval_audio/urduspeech-Std_00186.wav,2.818
+urduspeech-Std_00187,urduspeech-Std,NEWS,وزیر اعلی خیبر پختونخواہ سمیت چھ رہنماؤں کو بانی پی ٹی آئی سے ملاقات کی اجازت آج بھی نہ مل سکی,/kaggle/working/eval_audio/urduspeech-Std_00187.wav,6.092
+urduspeech-Std_00188,urduspeech-Std,PODCAST,شاید اسی لیے بھی مجھے غالب پسند ہیں کیونکہ وہ بھی میری طرح ایک نا معاشرے سے بیزار آدمی تھا۔,/kaggle/working/eval_audio/urduspeech-Std_00188.wav,5.367
+urduspeech-Std_00189,urduspeech-Std,POETRY,تو دید کے قابل نہ ہو,/kaggle/working/eval_audio/urduspeech-Std_00189.wav,2.869
+urduspeech-Std_00190,urduspeech-Std,PROSES,اگر آپ کو آپ کسی کو شادی نہ کرنے کے بارے میں قائل کرنا چاہتے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00190.wav,5.721
+urduspeech-Std_00191,urduspeech-Std,ROADSIDE,سر بھی ہٹاؤ یار بس بچیوں سے بھر دوں گا نسٹ کو ساری بچیاں نسٹ میں لے آؤں گا اور کوٹا چینج کر دوں گا سول میں سیونٹی فائیو پرسنٹ بچیاں ٹوئنٹی فائیو پرسنٹ بچے,/kaggle/working/eval_audio/urduspeech-Std_00191.wav,9.703
+urduspeech-Std_00192,urduspeech-Std,VLOG,اس کو بھی ہم تھوڑا بہت,/kaggle/working/eval_audio/urduspeech-Std_00192.wav,2.177
+urduspeech-Std_00193,urduspeech-Std,YOUTUBEREVIEWS,جی آمنہ شر پسند سے شروع کریں,/kaggle/working/eval_audio/urduspeech-Std_00193.wav,3.24
+urduspeech-Std_00194,urduspeech-Std,COMEDYSHOW,اس کو دے دیں بھئی ان کا ہاتھ نہیں رک پا رہا ایک جگہ۔ ہاں بھئی پوچھو۔ بیٹا کچھ تو تیار ہو کے آتے بنیان پہن کر ہی آ گئے تم۔,/kaggle/working/eval_audio/urduspeech-Std_00194.wav,7.273
+urduspeech-Std_00195,urduspeech-Std,DRAMA,یار کہاں چلے گئے تھے تمہیں رونا چاہیے تھا,/kaggle/working/eval_audio/urduspeech-Std_00195.wav,1.94
+urduspeech-Std_00196,urduspeech-Std,FILM,ہاں ہاں صبح جڈی اچھا تھیں، کوئی ملونگا۔,/kaggle/working/eval_audio/urduspeech-Std_00196.wav,3.307
+urduspeech-Std_00197,urduspeech-Std,INTERVIEWS,کلر یہ چا کتنے دے دیا اب آپ چاہو لمبی,/kaggle/working/eval_audio/urduspeech-Std_00197.wav,2.852
+urduspeech-Std_00198,urduspeech-Std,NEWS,دو ہزار انیس میں چینی کی ایکسپورٹ کی اجازت ظاہر کرتی ہے اشرافیہ اپنے مفاد کے لیے پالیسیوں پر قابض ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00198.wav,7.171
+urduspeech-Std_00199,urduspeech-Std,PODCAST,یا رب زمانہ مجھ کو مٹاتا ہے کس لیے لوح جہاں پہ حرف مکرر نہیں ہوں میں اس میں کون سی ایسی بات ہے جو کہ مشکل ہے,/kaggle/working/eval_audio/urduspeech-Std_00199.wav,7.105
+urduspeech-Std_00200,urduspeech-Std,POETRY,دل میں مقدر لے کے,/kaggle/working/eval_audio/urduspeech-Std_00200.wav,2.278
+urduspeech-Std_00201,urduspeech-Std,PROSES,تو یہی سواریاں دھکے لگا لگا کر منزل مقصود تک پہنچا دیتی تھیں۔,/kaggle/working/eval_audio/urduspeech-Std_00201.wav,4.118
+urduspeech-Std_00202,urduspeech-Std,ROADSIDE,اُنی اُنی اُنی اچھی ہوتی ہے,/kaggle/working/eval_audio/urduspeech-Std_00202.wav,2.716
+urduspeech-Std_00203,urduspeech-Std,VLOG,آپ اس کو اس کی مدد سے بھی لگا سکتے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00203.wav,2.92
+urduspeech-Std_00204,urduspeech-Std,YOUTUBEREVIEWS,ہاں ناں ناں جتھے وی کرسی لا دیو اسی بہہ جاواں گے,/kaggle/working/eval_audio/urduspeech-Std_00204.wav,2.244
+urduspeech-Std_00205,urduspeech-Std,COMEDYSHOW,وہ کیا کہتے ہیں وہ جو ہوتی ہے سوئی گیس کیا کالونی ہوتی ہے,/kaggle/working/eval_audio/urduspeech-Std_00205.wav,4.506
+urduspeech-Std_00206,urduspeech-Std,DRAMA,کون شہزادہ؟,/kaggle/working/eval_audio/urduspeech-Std_00206.wav,1.58
+urduspeech-Std_00207,urduspeech-Std,FILM,دس پنڈوں میں مٹھائی بانٹنی ہو تو کتنی مٹھائی بناؤ گے؟ دس من۔ تو بناؤ بسم اللہ کرو۔ میرا منہ کیا دیکھ رہے ہو؟,/kaggle/working/eval_audio/urduspeech-Std_00207.wav,7.189
+urduspeech-Std_00208,urduspeech-Std,INTERVIEWS,بٹنز دے دیے ہیں تاکہ سلپ نہ ہو۔ ہمم۔ بٹنز یہاں لگا دیے ہیں نا کیونکہ یہ بھاری ہے۔ اچھا اور یہ بھی ہے کوٹ یہ میں نے رکھا ہے کھلا پورا بند نہیں کیا ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00208.wav,10.058
+urduspeech-Std_00209,urduspeech-Std,NEWS,ا دیکھیں اا اللہ نہ کرے کہ یہ کوئی نوبت ائے کہ کوئی ایسی چیزیں ہوں کہ جو فیصلہ واپس ہو جائے۔,/kaggle/working/eval_audio/urduspeech-Std_00209.wav,6.261
+urduspeech-Std_00210,urduspeech-Std,PODCAST,غزل کی دنیا کا تو پروٹیگنسٹ کافی ہے,/kaggle/working/eval_audio/urduspeech-Std_00210.wav,2.177
+urduspeech-Std_00211,urduspeech-Std,POETRY,کہ اسلام میں کب اور کن حالات میں ایک خاص نقطہ نظر سے مختصر وقفے کے نکاح کی اجازت ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00211.wav,6.733
+urduspeech-Std_00212,urduspeech-Std,PROSES,آپ کی محبت اور توجہ کا بہت بہت شکریہ۔,/kaggle/working/eval_audio/urduspeech-Std_00212.wav,3.796
+urduspeech-Std_00213,urduspeech-Std,ROADSIDE,ہاں جی اب میں نے بھی آنا ہے,/kaggle/working/eval_audio/urduspeech-Std_00213.wav,2.041
+urduspeech-Std_00214,urduspeech-Std,VLOG,اور پھر آپ کو دکھاؤں گی کہ یہ اس طرح سے اکٹھا نہیں ہوگا۔,/kaggle/working/eval_audio/urduspeech-Std_00214.wav,2.936
+urduspeech-Std_00215,urduspeech-Std,YOUTUBEREVIEWS,اچھا ٹھیک ہے۔ چلیں پارک کر دیتے ہیں اس بار۔,/kaggle/working/eval_audio/urduspeech-Std_00215.wav,2.008
+urduspeech-Std_00216,urduspeech-Std,COMEDYSHOW,بھئی یہ اولاد نرینہ کو آپ نے شادی کے ساتھ لازم و ملزوم کیسے قرار دے دیا میاں,/kaggle/working/eval_audio/urduspeech-Std_00216.wav,5.163
+urduspeech-Std_00217,urduspeech-Std,DRAMA,وہ ٹھیک نہیں تھا۔ کچھ نہ کچھ ضرور ہوا تھا۔ وہ آیا کہاں سے تھا؟,/kaggle/working/eval_audio/urduspeech-Std_00217.wav,8.44
+urduspeech-Std_00218,urduspeech-Std,FILM,راتیں نیلے بادل یا آنکھوں میں لیے,/kaggle/working/eval_audio/urduspeech-Std_00218.wav,4.219
+urduspeech-Std_00219,urduspeech-Std,INTERVIEWS,بلاک پرنٹ ہے یا سکرین پرنٹ ہے؟ بلاک پرنٹ,/kaggle/working/eval_audio/urduspeech-Std_00219.wav,2.633
+urduspeech-Std_00220,urduspeech-Std,NEWS,طیارے کو چھونے کے لیے بے قرار نظر آئے۔,/kaggle/working/eval_audio/urduspeech-Std_00220.wav,2.363
+urduspeech-Std_00221,urduspeech-Std,PODCAST,یا تو آپ ایک شیکسپیئر کا لکھ رہے ہیں آغا حشر لکھ رہے ہیں جو ورلڈ ہی وہ بلڈ کر رہے ہیں۔ Hm.,/kaggle/working/eval_audio/urduspeech-Std_00221.wav,4.607
+urduspeech-Std_00222,urduspeech-Std,POETRY,ملتے ہوئے دلوں کے بیچ,/kaggle/working/eval_audio/urduspeech-Std_00222.wav,2.126
+urduspeech-Std_00223,urduspeech-Std,PROSES,اب نماز بھی زیادہ جی لگا کر پڑھتا ہوں اور دعا بھی جی سے مانگتا ہوں۔,/kaggle/working/eval_audio/urduspeech-Std_00223.wav,4.438
+urduspeech-Std_00224,urduspeech-Std,ROADSIDE,پاک سر زمین شاد باد,/kaggle/working/eval_audio/urduspeech-Std_00224.wav,3.595
+urduspeech-Std_00225,urduspeech-Std,VLOG,تو اگر میں لاک کر دوں گی نا تو میں لاک کرنے سے پہلے اس کو سیٹل کرتی ہوں پھر لاک کرتی ہوں,/kaggle/working/eval_audio/urduspeech-Std_00225.wav,3.78
+urduspeech-Std_00226,urduspeech-Std,YOUTUBEREVIEWS,نہیں تو مہر تو لگتی ہے اور بھائی بھی لگتا ہے تو صرف ہانیہ نہیں لگتی۔,/kaggle/working/eval_audio/urduspeech-Std_00226.wav,3.055
+urduspeech-Std_00227,urduspeech-Std,COMEDYSHOW,یہ ہو چکا ہے میرے ساتھ۔ اچھا۔ لیکن ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00227.wav,2.667
+urduspeech-Std_00228,urduspeech-Std,DRAMA,یار تم سے اتنا سا کام نہیں ہو سکا؟ اب میں کہاں ڈھونڈتا پھروں گا انہیں؟ حد ہو گئی یہ۔ دیکھ کے چلو۔ آنکھیں نہیں تمہارے چہرے پہ؟,/kaggle/working/eval_audio/urduspeech-Std_00228.wav,6.82
+urduspeech-Std_00229,urduspeech-Std,FILM,کہ سوا پانچ بجے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00229.wav,2.193
+urduspeech-Std_00230,urduspeech-Std,INTERVIEWS,جو گنگنا رہی ہے وہ سب کو جگا رہی ہے وہ اب پھول لے کے چونچ میں وہ چڑیا چہچہائی ہے اے,/kaggle/working/eval_audio/urduspeech-Std_00230.wav,10.091
+urduspeech-Std_00231,urduspeech-Std,NEWS,ملک کے مختلف شہروں میں پولیو کے خلاف چار روزہ مہم کا آغاز ہو گیا ہے۔ حافظ آباد، استور اور سرگودھا میں پولیو کے قطرے پلائے جا رہے ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00231.wav,6.885
+urduspeech-Std_00232,urduspeech-Std,PODCAST,اب اس میں کام دیکھیں کہ شعلے سے نہ ہوتی,/kaggle/working/eval_audio/urduspeech-Std_00232.wav,3.443
+urduspeech-Std_00233,urduspeech-Std,POETRY,قبا خاک کی پہنی میں نے,/kaggle/working/eval_audio/urduspeech-Std_00233.wav,2.21
+urduspeech-Std_00234,urduspeech-Std,PROSES,واقعی سچ ہے، یہ اجکن جو آخر میں ملگجے رنگ کی ہو گئی تھی۔,/kaggle/working/eval_audio/urduspeech-Std_00234.wav,3.476
+urduspeech-Std_00235,urduspeech-Std,ROADSIDE,یار میں تو کہتا کرفیو ہٹاؤ بچے بچیے ساتھ,/kaggle/working/eval_audio/urduspeech-Std_00235.wav,3.527
+urduspeech-Std_00236,urduspeech-Std,VLOG,لیکن کہیں کہیں میں چیٹنگ بھی کر لیتی ہوں میں ایسے ایسے کر جاتی ہوں۔,/kaggle/working/eval_audio/urduspeech-Std_00236.wav,2.852
+urduspeech-Std_00237,urduspeech-Std,YOUTUBEREVIEWS,کہ اوئے، او تکا نہیں لگ گیا۔ تکا نہیں، تکا، تکا نہیں لگ گیا کہ نہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00237.wav,3.46
+urduspeech-Std_00238,urduspeech-Std,COMEDYSHOW,تو اسی طرح کبھی ایسا ہوا ہے آپ کے ساتھ کہ کسی ایکٹر کی تعریف کر دی ہو کہ بہت اچھا کام کیا آپ ने۔ बहुत اچھا دیکھی نہ؟,/kaggle/working/eval_audio/urduspeech-Std_00238.wav,5.586
+urduspeech-Std_00239,urduspeech-Std,DRAMA,ٹھیک ہے. میں کل بھجوا دوں گی.,/kaggle/working/eval_audio/urduspeech-Std_00239.wav,2.84
+urduspeech-Std_00240,urduspeech-Std,FILM,لیکن یہ کمبخت میرے مر جانے کے ڈر سے یہیں بیٹھے رہے۔,/kaggle/working/eval_audio/urduspeech-Std_00240.wav,3.325
+urduspeech-Std_00241,urduspeech-Std,INTERVIEWS,اور اس کے آپ ٹیسلز دیکھیں کتنے خوبصورت سے لگے ہوئے ہیں۔ سارے دور دور ہر جگہ,/kaggle/working/eval_audio/urduspeech-Std_00241.wav,5.619
+urduspeech-Std_00242,urduspeech-Std,NEWS,وہ عمل درآمد करना जानती है और छोटे बच्चों को اٹھارہ سال سے کم عمر بچوں को جو ہے वो इजाजत ना मिले यह भी जरूरी था और इसके साथ-साथ,/kaggle/working/eval_audio/urduspeech-Std_00242.wav,9.129
+urduspeech-Std_00243,urduspeech-Std,PODCAST,ہم مس... ہم نے ان کو پاکستانی کر دیا، یہ بڑی زیادتی کی ہے ان کے ساتھ۔,/kaggle/working/eval_audio/urduspeech-Std_00243.wav,3.155
+urduspeech-Std_00244,urduspeech-Std,POETRY,یہ اس دیوار کی پچھلی جانب,/kaggle/working/eval_audio/urduspeech-Std_00244.wav,2.581
+urduspeech-Std_00245,urduspeech-Std,PROSES,زور پیدا کرنے کے لیے آخر میں بڑھا دیجیے کہ مقرر آں کہ اس علاقے میں جو رقمیں ڈوبیں گی انہیں میرے سوا کوئی تخمیر وصول نہیں کر سکتا۔,/kaggle/working/eval_audio/urduspeech-Std_00245.wav,8.556
+urduspeech-Std_00246,urduspeech-Std,ROADSIDE,تو ابھی میں آپ کو سیلز کا ڈیپارٹمنٹ بھی دکھاتی ہوں اندر سے اور آپ میرے ساتھ ساتھ چلیں۔,/kaggle/working/eval_audio/urduspeech-Std_00246.wav,4.86
+urduspeech-Std_00247,urduspeech-Std,VLOG,آپ اس کو برش کی مدد سے بھی لگا سکتے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00247.wav,2.548
+urduspeech-Std_00248,urduspeech-Std,YOUTUBEREVIEWS,نہیں نہیں لیکن وہ مشکل نہیں ہو جاتا,/kaggle/working/eval_audio/urduspeech-Std_00248.wav,2.379
+urduspeech-Std_00249,urduspeech-Std,COMEDYSHOW,جانے والے نہیں ہیں لیکن بچے ہیں جانے والے,/kaggle/working/eval_audio/urduspeech-Std_00249.wav,2.414
+urduspeech-Std_00250,urduspeech-Std,DRAMA,لیکن یہ اتنا آسان نہیں,/kaggle/working/eval_audio/urduspeech-Std_00250.wav,2.24
+urduspeech-Std_00251,urduspeech-Std,FILM,کو چین ملے گا چاہیے السلام علیکم جی وعلیکم السلام,/kaggle/working/eval_audio/urduspeech-Std_00251.wav,3.712
+urduspeech-Std_00252,urduspeech-Std,INTERVIEWS,چیز کیا نہیں ہے۔ ideas. Very good idea. تو یہ میں نے یہ پہنا اور دیکھو دوپٹہ بھی اس کے ساتھ یہ دیکھو۔ ہاں۔,/kaggle/working/eval_audio/urduspeech-Std_00252.wav,5.931
+urduspeech-Std_00253,urduspeech-Std,NEWS,کراچی میں کچھ اور کہتے ہیں، لاڑکانہ اور اسلام آباد میں موقف الگ ہوتا ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00253.wav,4.522
+urduspeech-Std_00254,urduspeech-Std,PODCAST,وہ چیز تو پتہ چل جاتی ہے نا اگر کسی نے فلسفہ دکھانا بھی ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00254.wav,3.189
+urduspeech-Std_00255,urduspeech-Std,POETRY,دکھ اوڑھتے نہیں کبھی بزم طرب میں ہم واہ ملبوس دل کو تن کا لبادہ نہیں کیا واہ واہ,/kaggle/working/eval_audio/urduspeech-Std_00255.wav,8.488
+urduspeech-Std_00256,urduspeech-Std,PROSES,آہ بھر کر فرماتے جب تک چاروں زندہ ہیں ایک اور کیسے کر لوں؟,/kaggle/working/eval_audio/urduspeech-Std_00256.wav,4.404
+urduspeech-Std_00257,urduspeech-Std,ROADSIDE,اور یہ ایک کیفے ہے جہاں پہ لوگ کھانا پینا وغیرہ سب کرتے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00257.wav,4.269
+urduspeech-Std_00258,urduspeech-Std,VLOG,تو اس کو ہم تھوڑا سا لیں گے، پھر فیس پہ اپلائی کرتے ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00258.wav,3.172
+urduspeech-Std_00259,urduspeech-Std,YOUTUBEREVIEWS,ہمارے انٹرویوز میں تو ایسے ہم کو پوچھتے ہی نہیں,/kaggle/working/eval_audio/urduspeech-Std_00259.wav,2.447
+urduspeech-Std_00260,urduspeech-Std,COMEDYSHOW,میں نے سو میں نے شوز کیے ہیں کتنے,/kaggle/working/eval_audio/urduspeech-Std_00260.wav,2.008
+urduspeech-Std_00261,urduspeech-Std,DRAMA,اب بعد میں پہلے اصل بڑا مسئلہ,/kaggle/working/eval_audio/urduspeech-Std_00261.wav,2.14
+urduspeech-Std_00262,urduspeech-Std,FILM,اوئے پہلے رانجھا تو بن کے دکھا۔ بن जाऊंगा بابا جی।,/kaggle/working/eval_audio/urduspeech-Std_00262.wav,3.865
+urduspeech-Std_00263,urduspeech-Std,INTERVIEWS,کیوں گنگنا رہی ہے وہ سب کو جگا رہی ہے وہ ہاں پھول لے کے چونچ میں جو چڑیا چہچہائی ہے صبح ہو,/kaggle/working/eval_audio/urduspeech-Std_00263.wav,11.441
+urduspeech-Std_00264,urduspeech-Std,NEWS,آئی ایس پی آر نے بتایا۔ ایئر چیف یو اے ای کے انڈر سیکرٹری برائے دفاع اور اماراتی ایئر فورس کے کمانڈر سے ملے۔,/kaggle/working/eval_audio/urduspeech-Std_00264.wav,6.53
+urduspeech-Std_00265,urduspeech-Std,PODCAST,یار میں کوئی سکالر تو نہیں ہوں میں تو غالب کو بہت اچھا بہت پسند مزا اتا ہے غالب کو پڑھنے میں غالب نے صرف یہ ہے کہ,/kaggle/working/eval_audio/urduspeech-Std_00265.wav,6.969
+urduspeech-Std_00266,urduspeech-Std,POETRY,میں نے کہا نہیں ویسے ہی عام محبوباؤں سے متعلق,/kaggle/working/eval_audio/urduspeech-Std_00266.wav,3.307
+urduspeech-Std_00267,urduspeech-Std,PROSES,میں نے حیران ہو کر عسکری صاحب کو دیکھا,/kaggle/working/eval_audio/urduspeech-Std_00267.wav,2.211
+urduspeech-Std_00268,urduspeech-Std,ROADSIDE,کچھ نہیں ریلیف یار مزا نہیں آ رہا۔,/kaggle/working/eval_audio/urduspeech-Std_00268.wav,2.244
+urduspeech-Std_00269,urduspeech-Std,VLOG,تو ہی آپ کا فیس لائٹس میں گلو کرتا ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00269.wav,2.666
+urduspeech-Std_00270,urduspeech-Std,YOUTUBEREVIEWS,سب ہو گئے لیکن ایسا نہیں ہو سکتا کہ آپ آئیں اور میں آپ سے تیری خواب میں توبہ توبہ توبہ توبہ یہ میں کوشش کرتا,/kaggle/working/eval_audio/urduspeech-Std_00270.wav,9.213
+urduspeech-Std_00271,urduspeech-Std,COMEDYSHOW,اور ہانیاں۔ مذاق بھائی۔,/kaggle/working/eval_audio/urduspeech-Std_00271.wav,2.649
+urduspeech-Std_00272,urduspeech-Std,DRAMA,میرے دوستوں کو بتاؤ,/kaggle/working/eval_audio/urduspeech-Std_00272.wav,1.08
+urduspeech-Std_00273,urduspeech-Std,FILM,Hi. ہائے,/kaggle/working/eval_audio/urduspeech-Std_00273.wav,2.278
+urduspeech-Std_00274,urduspeech-Std,INTERVIEWS,ندا اور اب دیکھو نا جب اس کے بعد جب آئیں گے تو میں نے اس کی ایک ساڑھی بنائی ہے تم وہ بھی دیکھنا۔,/kaggle/working/eval_audio/urduspeech-Std_00274.wav,5.045
+urduspeech-Std_00275,urduspeech-Std,NEWS,نائب وزیراعظم نے کہا پاکستان جنوبی ایشیا کو پرامن، مستحکم اور خوشحال بنانے کے لیے مثبت کردار ادا کرے گا۔,/kaggle/working/eval_audio/urduspeech-Std_00275.wav,6.632
+urduspeech-Std_00276,urduspeech-Std,PODCAST,ہمم ہو سکتا ہے آپ انٹرنیشنل آ کے بھی چھکے مار لیں۔,/kaggle/working/eval_audio/urduspeech-Std_00276.wav,2.599
+urduspeech-Std_00277,urduspeech-Std,POETRY,جلتی چھوڑ جائیں، انہیں کیا حق,/kaggle/working/eval_audio/urduspeech-Std_00277.wav,3.038
+urduspeech-Std_00278,urduspeech-Std,PROSES,جو انہوں نے انیس سو پچپن میں ایک ضعیف العمر پارسی سے تقریبا مفت لی تھی,/kaggle/working/eval_audio/urduspeech-Std_00278.wav,4.809
+urduspeech-Std_00279,urduspeech-Std,ROADSIDE,پڑھائی,/kaggle/working/eval_audio/urduspeech-Std_00279.wav,2.093
+urduspeech-Std_00280,urduspeech-Std,VLOG,مجھے تو بھئی یہ چیز بہت بری لگتی ہے جس طرح سے اکٹھی ہو جاتی ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00280.wav,3.021
+urduspeech-Std_00281,urduspeech-Std,YOUTUBEREVIEWS,ہم تو کام سے کام تک تعلق رکھتے ہیں,/kaggle/working/eval_audio/urduspeech-Std_00281.wav,2.211
+urduspeech-Std_00282,urduspeech-Std,COMEDYSHOW,یہ وہی تو نہیں جو بے سرا گا رہا ہے اور بہت برا گا رہا ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00282.wav,2.042
+urduspeech-Std_00283,urduspeech-Std,DRAMA,آپ کو بالکل ایسا نہیں کرنا چاہیے تھا ابھی تو ان لوگوں نے اتنا بڑا صدمہ اٹھایا ہے,/kaggle/working/eval_audio/urduspeech-Std_00283.wav,4.28
+urduspeech-Std_00284,urduspeech-Std,FILM,نہیں راستے میں ہیں۔ پر لگتا ہے آپ راستے में नहीं ہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00284.wav,3.038
+urduspeech-Std_00285,urduspeech-Std,INTERVIEWS,اور کوئی کپڑا جو ہے اس دن خراب نہیں کیونکہ,/kaggle/working/eval_audio/urduspeech-Std_00285.wav,2.667
+urduspeech-Std_00286,urduspeech-Std,NEWS,آئین کہتا ہے ریاست کو عوامی نمائندوں کو چلانا ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00286.wav,3.341
+urduspeech-Std_00287,urduspeech-Std,PODCAST,آپ آپ زبان درازی سے کام,/kaggle/working/eval_audio/urduspeech-Std_00287.wav,2.481
+urduspeech-Std_00288,urduspeech-Std,POETRY,پوچھ سکو گے دیش کی مٹی کیوں زہراب ہوئی؟ واہ واہ واہ۔ اور 43 برس کے بعد مقطع یہ,/kaggle/working/eval_audio/urduspeech-Std_00288.wav,7.037
+urduspeech-Std_00289,urduspeech-Std,PROSES,حضرت شاہ علاء الدین چراغ چشتی نظامی ریواڑوی تھا,/kaggle/working/eval_audio/urduspeech-Std_00289.wav,4.573
+urduspeech-Std_00290,urduspeech-Std,ROADSIDE,یونیورسٹی کے لوگ ٹھیک ہیں,/kaggle/working/eval_audio/urduspeech-Std_00290.wav,2.531
+urduspeech-Std_00291,urduspeech-Std,VLOG,ایسے ہی دیکھوں لیکن پھر بھی میں بہت ڈھیٹ ہوں۔ میں نے دیکھنا ادھر ہی ہے۔ لیکن کوئی بات نہیں۔,/kaggle/working/eval_audio/urduspeech-Std_00291.wav,4.337
+urduspeech-Std_00292,urduspeech-Std,YOUTUBEREVIEWS,اچھا اس کا ایک چوتھا سوال بھی بنتا ہے تین میں نے آپ سے پوچھے چوتھا سوال کیا ہے,/kaggle/working/eval_audio/urduspeech-Std_00292.wav,3.713
+urduspeech-Std_00293,urduspeech-Std,COMEDYSHOW,میں اب آیا کروں گا، میں ہفتے میں تین چار دن آیا کروں گا، اب گیارہ بجے آیا کروں گا میں۔,/kaggle/working/eval_audio/urduspeech-Std_00293.wav,4.691
+urduspeech-Std_00294,urduspeech-Std,DRAMA,اس مسئلے کا حل تو یہی ہے۔ زندگی میں واپس آنا تو ہوگا۔,/kaggle/working/eval_audio/urduspeech-Std_00294.wav,4.52
+urduspeech-Std_00295,urduspeech-Std,FILM,تو تم کیا کر لو گے فواد کھگا؟ تم جانتے نہیں ہو اسے۔ بات کر لے تو اڑ جاتی ہے اور فیصلہ کر لے تو پتھر پر لکھ دیتی ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00295.wav,10.698
+urduspeech-Std_00296,urduspeech-Std,INTERVIEWS,کھلی کھلی کھلی کھلی ہے اوس میں دھلی دھلی ذرا ذرا چھل بلی شرارتوں میں ہے گھلی,/kaggle/working/eval_audio/urduspeech-Std_00296.wav,9.247
+urduspeech-Std_00297,urduspeech-Std,NEWS,کہ پتنگ جو ہے وہ ضرور اڑائیں۔ لیکن یہ دھاتی ڈور کو استعمال کرنا، اس سے لوگوں کے گلے کاٹنا,/kaggle/working/eval_audio/urduspeech-Std_00297.wav,6.935
+urduspeech-Std_00298,urduspeech-Std,PODCAST,صبح کوئی اور بات کرے گا شام کوئی اور بات کرے رات کوئی اور بات کرے گا,/kaggle/working/eval_audio/urduspeech-Std_00298.wav,3.966
+urduspeech-Std_00299,urduspeech-Std,POETRY,تجھے کوئی شکایت ہے نہ افلاک سے ہے۔,/kaggle/working/eval_audio/urduspeech-Std_00299.wav,3.358
+fleurs_00300,fleurs,READ,1960 کی پوری دہائی میں، بریزیزنسکی نے جون ایف کینیڈی کے لیے بطور مشیر اور پھر لنڈن بی جونسن کی انتظامیہ کے لیے کام کیا۔,/kaggle/working/eval_audio/fleurs_00300.wav,8.7
+fleurs_00301,fleurs,READ,ہوہن نے استعفی دے دیا ہے اور اس کی جگہ کابینہ میں رکن پارلیمنٹ ایڈ ڈیوی لے گا۔ توقع کی جارہی ہے کہ رکن پارلیمنٹ نورمن لیمب وزیر تجارت ہوںگے کیوں کہ ڈیوی وزارت چھوڑ رہا ہے۔,/kaggle/working/eval_audio/fleurs_00301.wav,13.32
+fleurs_00302,fleurs,READ,جبکہ وہ ایک ہسپتال میں کام کرتا تھا، لیجن نے قبل از وقت ولادت پر اپنے فارغ وقت میں تفشیش شروع کر دی۔,/kaggle/working/eval_audio/fleurs_00302.wav,7.56
+fleurs_00303,fleurs,READ,زیر آب ٹوپولوجی کی وجہ سے واپسی کی رفتار چند گہرے سیکشن پرمرکوز ہوتی ہے، اور گہرے پانی میں تیز کرنٹ پیدا ہوسکتا ہے۔,/kaggle/working/eval_audio/fleurs_00303.wav,8.28
+fleurs_00304,fleurs,READ,ان کے دور میں خفیف تلوُّث ایزا مسئلہ نہیں تھا جیسا کہ وہ آج ہے۔ ان کی سکونت ایسے شہروں یا حوزات میں ہے جہا ں تک بآسانی پہنچا جا سکتا ہے بہ نسبت ان مقامات کے جو ماڈرن زمانے میں تعمیر کئے گئے۔,/kaggle/working/eval_audio/fleurs_00304.wav,11.88
+fleurs_00305,fleurs,READ,لیکن ان چڑیوں کی نسبت سے بہت سی باتیں جو ڈایناسور جیسی لگتی ہیں۔,/kaggle/working/eval_audio/fleurs_00305.wav,5.88
+fleurs_00306,fleurs,READ,53سالہ کومو نے اپنی گورنری اس سال شروع کیا تھا اور ہم جنس پرستوں کی شادی کو قانونی حیثیت دینے والے بل پر گزشتہ مہینہ دستخط کیا تھا۔,/kaggle/working/eval_audio/fleurs_00306.wav,10.62
+fleurs_00307,fleurs,READ,بالی میں دیگر ایجنڈے میں دنیا کے باقی ماندہ جنگلات کا تحفظ، اور کم آلودگی کے طریقے سے ترقی کرنے کیلئے ترقی پذیر ممالک کے ساتھ ٹیکنالوجز کا اشتراک کرنے کا موضوع شامل کیا گیا۔,/kaggle/working/eval_audio/fleurs_00307.wav,11.34
+fleurs_00308,fleurs,READ,یہاں اب بھی بہت سے مردو خواتین زندہ ہیں جنہوں نے یہاں زندہ رہنے کی جدوجہد کی، اور بہت سے لوگ ہیں جن کے اپنوں کا قتل کر دیا گیا، یا مرنے تک کام کرایا گیا، جیسے یہودی اور غیر یہودی۔,/kaggle/working/eval_audio/fleurs_00308.wav,12.18
+fleurs_00309,fleurs,READ,2002 میں گوما کو نائراگونگو آتش فشاں کے لاوا نے تباہ کر دیا تھا، جس شہر کی بیشتر سڑکوں بالخصوص شہر کے وسط بھر گئے تھے۔,/kaggle/working/eval_audio/fleurs_00309.wav,11.64
+fleurs_00310,fleurs,READ,ما‎‎ؤتحریک کے زیر اہتمام آزادی کی جدوجہد کے دوران شہر میں ایک پُر امن اجتماع کے نتیجے میں پیروماؤنٹ کے سربراہ ٹوپوا تماسیس لیلوفی سوم کی ہلاکت ہوئی۔,/kaggle/working/eval_audio/fleurs_00310.wav,10.92
+fleurs_00311,fleurs,READ,بیسویں صدی کی تحقیق سے ظاہر ہوا ہے کہ جینی تنوُّع کے دو مجموعے ہیں: ایک نہاں اور دوسرا عیاں۔,/kaggle/working/eval_audio/fleurs_00311.wav,8.4
+fleurs_00312,fleurs,READ,سکوٹرب بس 403 باقاعدگی سے کیبو ڈا روکا میں رکتے ہوئے سنٹارا جاتی ہے۔,/kaggle/working/eval_audio/fleurs_00312.wav,6.42
+fleurs_00313,fleurs,READ,"اس بحث کا باعث کاٹرینا طوفان کے عقب میں امداد اور باز تعمیر پر ہوئے مصارف کی بابت تنازعہ تھا؛ جسے بعض مالیاتی قدامت پسندوں نے مزاحاً ""بُش کی نیو آرلینس ڈیل"" کا عنوان دیا۔",/kaggle/working/eval_audio/fleurs_00313.wav,15.96
+fleurs_00314,fleurs,READ,آج واحد کیڑے جو اپنے پنکھوں کو پیچھے کی طرف نہیں موڑ سکتے وہ بھنبھیرے یا مئی مکھیاں ہیں۔,/kaggle/working/eval_audio/fleurs_00314.wav,7.08
+fleurs_00315,fleurs,READ,جزیرہ نما جھیلوں میں آپ کو لازمی طور پر یاٹ کی ضرورت نہیں ہوتی ہے۔,/kaggle/working/eval_audio/fleurs_00315.wav,5.76
+fleurs_00316,fleurs,READ,اولیور سیکس نے اپنے اخبار دی پریزیڈنٹ اسپیچ میں، اشارہ دیا کہ ایسے افراد جو دماغ میں نقص ہونے کی وجہ سے بات چیت سمجھنے کے قابل نہیں ہوتے ہیں وہ کیسے اخلاص کا درست طریقے سے اندازہ لگانے کے قابل ہیں۔,/kaggle/working/eval_audio/fleurs_00316.wav,13.74
+fleurs_00317,fleurs,READ,تمہارے نارمل نیند کے اوقات میں نیند کا ٹوٹنا اور پھر (10–60 منٹ میں) دوبارہ سو جانا ایک با مقصد عمل ہے۔,/kaggle/working/eval_audio/fleurs_00317.wav,9.0
+fleurs_00318,fleurs,READ,آخرکار، ہہت سی چھوٹے قد کی بلیاں بشمول گھریلو بلیوں کے جو بڑی تعداد میں پائے جانے والے کیڑوں مکوڑوں اور چوہوں کو کھا جاتی ہیں۔,/kaggle/working/eval_audio/fleurs_00318.wav,8.52
+fleurs_00319,fleurs,READ,اس نے ہمیں ٹرین، کار، اور نقل و حمل کے بہت سے دیگر وسائل مہیا کئے۔,/kaggle/working/eval_audio/fleurs_00319.wav,6.84
+fleurs_00320,fleurs,READ,ورچوئل اسکافولڈس سافٹ ویئر میں اندرونی طور پر نصب کیے جاتے۔ ان کا مقصد سوال کرنا، آمادہ کرنا اور ان طریقہائے کار کی وضاحت کرنا ہے جو طالب علم کو تنہا حل کرنے میں چیلنج پیش کر سکتے ہیں۔,/kaggle/working/eval_audio/fleurs_00320.wav,12.84
+fleurs_00321,fleurs,READ,چاند کی سطح چٹانوں اور گرد سے بنی ہے۔ چاند کی بیرونی سطح پرت کہلاتی ہے۔,/kaggle/working/eval_audio/fleurs_00321.wav,5.1
+fleurs_00322,fleurs,READ,سینٹ پیٹرز برگ کروز میں قصبے میں گزارا جانے والا تفریحی وقت شامل ہے۔ کروز کے مسافروں کو ویزا کے تقاضوں سے استثنیٰ حاصل ہے (شرائط کی پڑتال کریں)۔,/kaggle/working/eval_audio/fleurs_00322.wav,11.16
+fleurs_00323,fleurs,READ,فوٹوگرفرس بعد میں اس بوڑھی عورت کی جگہ بیٹھ گئے جو رفعِ حاجت کے لئے گئی۔ مینڈوزا کو گولی مار دی گئی۔,/kaggle/working/eval_audio/fleurs_00323.wav,7.86
+fleurs_00324,fleurs,READ,ہائڈروجن برق پارے وہ پروٹون ہیں جن کے الیکٹرون انہیں الگ کرتے ہیں (چونکہ ہائڈروجن ایٹمز میں ایک پروٹون اور ایک الیکٹرون پر مشتمل ہوتے ہیں)۔,/kaggle/working/eval_audio/fleurs_00324.wav,10.26
+fleurs_00325,fleurs,READ,اٹلانٹک ہریکین سیزن کے دسواں نامی طوفان۔ سب ٹراپیکل اسٹارم جیری آج بحراوقیانوس میں بن گیا۔,/kaggle/working/eval_audio/fleurs_00325.wav,9.84
+fleurs_00326,fleurs,READ,1537ء میں اسونسیون کی بنیاد کے بعد پیراگئے اپنا دیسی کردار اور شناخت برقرار رکھنے میں کامیاب رہا۔,/kaggle/working/eval_audio/fleurs_00326.wav,7.32
+fleurs_00327,fleurs,READ,یہ کرسٹ نزدیکی جانب تقریباً 70 کلومیٹر دبیز ہے اور دوسری جانب 100 کلومیٹر دبیز ہے۔,/kaggle/working/eval_audio/fleurs_00327.wav,6.36
+fleurs_00328,fleurs,READ,ہائتی انسٹی ٹیوٹ برائے انصاف و جمہوریت نے ایک آزاد مطالعہ کا حوالہ دیا ہے جسمیں اس بات کا اشارہ دیا گیا ہے کہ اقوام متحدہ کی سلامتی سے متعلق نیپالی بٹالین نامعلوم طور پر ہائتی بیماری لے کر آئی۔,/kaggle/working/eval_audio/fleurs_00328.wav,14.4
+fleurs_00329,fleurs,READ,کری مسالہ اور نباتات کے ساتھ گوشت یا سبزی سے بنائی جانے والی ایک ڈش ہے۔,/kaggle/working/eval_audio/fleurs_00329.wav,6.06
+fleurs_00330,fleurs,READ,جس عہد میں یہ واقعات پیش آئے اسے عام طور پر 11ویں، 12ویں، اور 13ویں صدی (1000–1300عیسوی) میں یوروپی تاریخ عہد کا قرون وسطی کہا جاتا ہے۔,/kaggle/working/eval_audio/fleurs_00330.wav,9.18
+fleurs_00331,fleurs,READ,جزیرہ ہانگ کانگ کے نام سے ہانگ کانگ خطے کا نام پڑا ہے اور یہ وہ جگہ ہے جسے بہت سارے سیاح اپنی سیاحت کا مرکز سمجھتے ہیں۔,/kaggle/working/eval_audio/fleurs_00331.wav,9.72
+fleurs_00332,fleurs,READ,گرین لینڈ میں آبادی بہت کم تھی۔ نورس ساگاس میں وہ کہتے ہیں کہ ایرک دی ریڈ کو قتل کے جرم میں آئس لینڈ سے دربدر کیا گیا تھا، اور مزید مغرب کی  طرف سفر کرتے ہوئے سبزہ زار ملا اور اس کا نام گرین لینڈ رکھ دیا-,/kaggle/working/eval_audio/fleurs_00332.wav,15.12
+fleurs_00333,fleurs,READ,کیونکہ ڈائنا سور کی پنکھ میں اچھی طرح سے تیار شدہ شافٹ نہیں ہوتا، جس کو ڈنڈی کہا جاتا ہے، تاہم وہ پنکھ کی دوسری خصوصیات رکھتی ہیں - ذیلی ڈنڈی اور نوک - محققین نے یہ نتیجہ اخذ کیا کہ ڈنڈی میں بعد میں دیگر خصوصیات کے ارتقائی نشو نما کا امکان تھا۔,/kaggle/working/eval_audio/fleurs_00333.wav,16.62
+fleurs_00334,fleurs,READ,فوٹوگرفرس بعد میں اس بوڑھی عورت کی جگہ بیٹھ گئے جو رفعِ حاجت کے لئے گئی۔ مینڈوزا کو گولی مار دی گئی۔,/kaggle/working/eval_audio/fleurs_00334.wav,6.96
+fleurs_00335,fleurs,READ,فلپائنی فوٹوگرافروں کے ساتھ چھےاغوا شدگان کو جلد رہا کر دیا گیا تھا، جِن میں بچّے اور بُوڑھے شامل تھے۔,/kaggle/working/eval_audio/fleurs_00335.wav,6.24
+fleurs_00336,fleurs,READ,ڈسپلے میں پانچ منٹ دیکھنے کے بعد ہوا اندر داخل ہونے لگی، ایک منٹ بعد ہوا 70کیلو میٹر/گھنٹہ کی رفتار سے ہوا پہنچنے لگی۔۔۔اس کے بعد بارش شروع ہوگئی، لیکن یہ بوندیں اتنی تیز اور بڑی تھی کہ یہ آپ کی جلد میں سوئی کی طرح چبھ رہی تھی، اس کے بعد اولے آسمان سے گرنے لگے، جس سے لوگ خوف زدہ ہوگئے اور چیخنے چلانے لگے اور ایک دوسرے کی طرف دوڑنے لگے۔,/kaggle/working/eval_audio/fleurs_00336.wav,23.58
+fleurs_00337,fleurs,READ,بیسویں صدی کی تحقیق سے ظاہر ہوا ہے کہ جینی تنوُّع کے دو مجموعے ہیں: ایک نہاں اور دوسرا عیاں۔,/kaggle/working/eval_audio/fleurs_00337.wav,7.02
+fleurs_00338,fleurs,READ,بدقسمتی سے ٹریفک کی روانی کا مطالعہ بہت مشکل ہے کیونکہ ڈرائیور کے رویہ کی پیشن گوئی سو فیصدی یقینی کے ساتھ نہیں کی جاسکتی ہے۔,/kaggle/working/eval_audio/fleurs_00338.wav,9.0
+fleurs_00339,fleurs,READ,ہسپتال نے انفیکشن پر قابو پانے کے لیے پروٹوکول کی تقلید کی ہے، جس میں مریض کو دیگر سے علیحدہ کرنا شامل ہے تاکہ دیگر افراد کے ممکنہ انفیکشن سے بچا جا سکے۔,/kaggle/working/eval_audio/fleurs_00339.wav,10.68
+fleurs_00340,fleurs,READ,ان جوڑوں کو اپنے بچّے کے لیے ایک ایڈاپشن پلان بنانے کا انتخاب کرنا پڑے گا۔,/kaggle/working/eval_audio/fleurs_00340.wav,6.6
+fleurs_00341,fleurs,READ,بڑے پیمانے پر کار کی ملکیت سڑکوں پر حادثات کی اونچی شرح کی جانب بھی لے جاتی ہے، جس سے صحت کے شعبے میں نئی تکنیکوں کی ایجاد ہوتی ہے تاکہ تباہ اجسام کی مرمت کی جاسکے۔,/kaggle/working/eval_audio/fleurs_00341.wav,10.32
+fleurs_00342,fleurs,READ,ممکن ہے کہ افراد اس امر کی توقع نہ رکھتے ہوں کہ گھر واپس جانے والے مسافروں کے لیے صبر اور سمجھ بوجھ بھی ضروری ہے۔,/kaggle/working/eval_audio/fleurs_00342.wav,8.34
+fleurs_00343,fleurs,READ,"ڈنڈی یونیورسٹی کی پروفیسر پامیلا فرگوسن نے ارشاد فرمایا ""وہ صحافی جو مشبوہین کے فوٹو وغیرہ چھاپتے ہیں وہ ایک حطرناک لائن پر چل رہے ہیں۔""",/kaggle/working/eval_audio/fleurs_00343.wav,9.72
+fleurs_00344,fleurs,READ,بگ کی اصطلاح ماہرین حشریات کے ذریعے حشرات ارض کے اس گروہ کے لئے رسمی مفہوم میں استعمال ہوتی ہے۔,/kaggle/working/eval_audio/fleurs_00344.wav,7.14
+fleurs_00345,fleurs,READ,"مصر کے وادی اموات میں واقع جیزہ پلیٹو، یا ""جیزہ نیکروپولیس"" میں متعدد اہرام (جن میں اہرام عظیم سب سے بڑا ہے)، متعدد چھوٹے مقبرے، متعدد معابد اور ابو الھول شامل ہے۔",/kaggle/working/eval_audio/fleurs_00345.wav,12.72
+fleurs_00346,fleurs,READ,ایک بم گورنر جنرل کے دفتر کے باہر پھٹا.,/kaggle/working/eval_audio/fleurs_00346.wav,3.72
+fleurs_00347,fleurs,READ,پھر بھی، حکام سے صلاح و مشورہ لیں، تمام علامات کی تعمیل کریں، اور حفاظتی انتباہات پر مکمل توجہ دیں۔,/kaggle/working/eval_audio/fleurs_00347.wav,8.52
+fleurs_00348,fleurs,READ,تاہم یہ صحیح نہیں ہے۔ اگرچہ دستاویز کی پشت پر کچھ لکھا ہوا ہے، لیکن یہ خزانے کا نقشہ نہیں ہے۔,/kaggle/working/eval_audio/fleurs_00348.wav,6.66
+fleurs_00349,fleurs,READ,خاص طور پر، یہ دعوی کیا جاتا ہے کہ ایک شخص معلوم کرسکتا ہےکہ آیا وہ مائکرو ایسپریشن درست طریقے سے پیش کرتے ہوئے جھوٹ تو نہیں بول رہا ہے۔,/kaggle/working/eval_audio/fleurs_00349.wav,11.4
+fleurs_00350,fleurs,READ,دماغ کی پتھالوجی اور فردی سلوک کے مابین ترابُط سے سائنس دانوں کو ان کی تحقیقات میں مدد ملتی ہے۔,/kaggle/working/eval_audio/fleurs_00350.wav,8.76
+fleurs_00351,fleurs,READ,بکریوں کو غالباً سب سے پہلے ایران کے زغروز پہاڑوں میں قریباً 10،000 سال پہلے گھروں میں پالا گیا۔,/kaggle/working/eval_audio/fleurs_00351.wav,8.88
+fleurs_00352,fleurs,READ,علاقائی اور موسمی آب و ہوا کے خراب مظاہروں میں سے دھند والی شدید برفانی طوفان، اولے کے طوفان، برفیلے طوفان اور دھول کے طوفان شامل ہیں۔,/kaggle/working/eval_audio/fleurs_00352.wav,9.36
+fleurs_00353,fleurs,READ,نیز ہر ایک خاندان کے درمیان منقسم صوبوں کا ایک غیر مستحکم دور تھا۔ ان ادوار کا سب سے مشہور زمانہ تھری سلطنتوں کا عہد تھا جر ہان اور جن خاندان کے ما بین 60 سال تک جاری رہا۔,/kaggle/working/eval_audio/fleurs_00353.wav,11.88
+fleurs_00354,fleurs,READ,لیکن ان چڑیوں کی نسبت سے بہت سی باتیں جو ڈایناسور جیسی لگتی ہیں۔,/kaggle/working/eval_audio/fleurs_00354.wav,4.32
+fleurs_00355,fleurs,READ,لیکن ”اونچے علاقوں“ میں رکھا جانا جو کہ خط استوا سے کُچھ ڈگری شمال کی جانب ہی ہے، آپ کو حدت (ہمیشہ) اور سخت دھوپ (جب آسمان صاف ہو، بہت ہی کم ایسا ہوتا ہے) دونوں کا سامنا کرنا پڑے گا۔,/kaggle/working/eval_audio/fleurs_00355.wav,16.74
+fleurs_00356,fleurs,READ,یہ تحقیق پرندوں میں پروں کے ارتقاء کا ادراک بھی فراہم کرتی ہے۔,/kaggle/working/eval_audio/fleurs_00356.wav,4.08
+fleurs_00357,fleurs,READ,اگرچہ گوما معقول حد تک محفوظ ہے، تاہم گوما سے باہر کسی بھی قسم کے دوروں پر شمالی کیوو صوبے میں جاری لڑائی کی حالت کو سمجھنے کے لیے تحقیقات ہونی چاہئیں۔,/kaggle/working/eval_audio/fleurs_00357.wav,9.84
+fleurs_00358,fleurs,READ,ہاٹ چاکلیٹ بلجین معیار کی ہے فروٹ جوس مہنگا ہے لیکن خوب ہے۔,/kaggle/working/eval_audio/fleurs_00358.wav,4.8
+fleurs_00359,fleurs,READ,بلاگ طلبہ کی تحریری قابلیت کوبھی بہتر بنا سکتے ہیں۔ طلبہ اپنی بلاگ نویسی کی شروعات گرامر اور اسپلنگ کی غلطیوں سے کرتے ہیں، سر انجام بلاگ خوانوں کی جماعت اسے درست کر دیتی ہے۔,/kaggle/working/eval_audio/fleurs_00359.wav,12.66
+fleurs_00360,fleurs,READ,شمال میں یہ علاقہ ساحل نے اور جنوب اور مغرب میں بحر اوقیانوس نے گھیر رکھا ہے۔,/kaggle/working/eval_audio/fleurs_00360.wav,5.94
+fleurs_00361,fleurs,READ,سکوٹرب بس 403 باقاعدگی سے کیبو ڈا روکا میں رکتے ہوئے سنٹارا جاتی ہے۔,/kaggle/working/eval_audio/fleurs_00361.wav,7.14
+fleurs_00362,fleurs,READ,بکریوں کو غالباً سب سے پہلے ایران کے زغروز پہاڑوں میں قریباً 10،000 سال پہلے گھروں میں پالا گیا۔,/kaggle/working/eval_audio/fleurs_00362.wav,6.84
+fleurs_00363,fleurs,READ,میٹرو میں عام اعلانات صرف کٹالن میں کیے جاتے ہیں، لیکن غیر منصوبہ بند مداخلت سے متعلق اعلانات خودساختہ نظام کے ذریعہ انگریزی،اسپینش، عربی، فرانسیسی اور جاپانی سمیت کئی زبانوں میں کئے جاتے ہیں۔,/kaggle/working/eval_audio/fleurs_00363.wav,13.14
+fleurs_00364,fleurs,READ,مسافروں کو پُر زور نصیحت کی جاتی ہے کہ وہ اپنے منطقہ کو لاحق ہونے والے شدید موسم کے خطرہ سے با خبر رہیں جو ان کے سفر کے پلان کو متاثر کر سکتا ہے۔,/kaggle/working/eval_audio/fleurs_00364.wav,8.64
+fleurs_00365,fleurs,READ,یہ غار جو مکہ کے شمال کے پہاڑ کی چوٹی پر واقع ہے باقی دنیا سے کاملاً الگ تھلگ ہے۔,/kaggle/working/eval_audio/fleurs_00365.wav,6.84
+fleurs_00366,fleurs,READ,اس سائٹ کے ساختوں پر نشان لگا کر یا گرافیٹی کھرچ کر اسے مسخ نہ کریں۔,/kaggle/working/eval_audio/fleurs_00366.wav,4.92
+fleurs_00367,fleurs,READ,درمیانی درجہ کے بیٹس مین سچن ٹنڈولکر اور راہول ڈریوڈ نے اچھی کارکردگی دکھائی اور انہوں نے مل کر سو رن بنائے۔,/kaggle/working/eval_audio/fleurs_00367.wav,7.92
+fleurs_00368,fleurs,READ,پودے قدرتی ماحول میں اپنے عروج پر ہوتے ہیں، لہٰذا ان کا ”بس ایک“ نمونہ ہٹانے کی خواہش سے خود کو روکیں۔,/kaggle/working/eval_audio/fleurs_00368.wav,9.78
+fleurs_00369,fleurs,READ,پودوں کے سب سے آسانی سے ملنے والے وسائل کے پتیوں اور دانوں میں پروٹین ہوتے ہیں، لیکن یہ ہم جیسی مخلوق کے لیے ہضم کرنا مشکل ہے جب تک کہ وہ پک نہ جائیں۔,/kaggle/working/eval_audio/fleurs_00369.wav,9.96
+fleurs_00370,fleurs,READ,اسے کیمیاء کی پی ایچ کہا جاتا ہے۔ آپ سرخ گوبھی جوس کا استعمال کرتے ہوئے ایک انڈیکیٹر بناسکتے ہیں۔,/kaggle/working/eval_audio/fleurs_00370.wav,9.18
+fleurs_00371,fleurs,READ,تمام جنوبی افریقی نیشنل پارکوں کی طرح، اس پارک کے لئے بھی یومیہ تحفظ اور انٹری کی فیس ہے۔,/kaggle/working/eval_audio/fleurs_00371.wav,5.88
+fleurs_00372,fleurs,READ,ایک آدمی صرف سوچ سکتا ہے کہ جب کوئی نئی چیز سامنے آتی ہے تو کیی بورڈ کیا ہوجائے گا۔,/kaggle/working/eval_audio/fleurs_00372.wav,6.84
+fleurs_00373,fleurs,READ,انقلابی جنگ کے دوران، تیرہ ریاستوں نے متحدہ ریاستوں کے آرٹیکل کے تحت، کانگریس کے ساتھ جو ان کا واحد جزء تھا، پہلے ایک کمزور مرکزی حکومت بنائی۔,/kaggle/working/eval_audio/fleurs_00373.wav,9.36
+fleurs_00374,fleurs,READ,مالدوا کا دارالحکومت کشیناو ہے۔ مقامی زبان رومانیائی ہے، لیکن روسی زبان بڑے پیمانے پر استعمال ہوتی ہے۔,/kaggle/working/eval_audio/fleurs_00374.wav,7.14
+fleurs_00375,fleurs,READ,"15اگست 1940 کو اتحادی افواج نے جنوبی فرانس پر حملہ کر دیا، اس حملے کو ""آپریشن ڈریگن"" کا نام دیا گیا۔",/kaggle/working/eval_audio/fleurs_00375.wav,7.8
+fleurs_00376,fleurs,READ,ان کے دور میں خفیف تلوُّث ایزا مسئلہ نہیں تھا جیسا کہ وہ آج ہے۔ ان کی سکونت ایسے شہروں یا حوزات میں ہے جہا ں تک بآسانی پہنچا جا سکتا ہے بہ نسبت ان مقامات کے جو ماڈرن زمانے میں تعمیر کئے گئے۔,/kaggle/working/eval_audio/fleurs_00376.wav,12.24
+fleurs_00377,fleurs,READ,ڈینیئل لینٹیگنے، اس بیماری پر اقوامِ متحدہ کے ایک ماہر، نے بیان دیا کہ یہ پھیلاؤ ممکنہ طور پر امن قائم کرنے والے افراد کے باعث ہُوا ہے۔,/kaggle/working/eval_audio/fleurs_00377.wav,9.96
+fleurs_00378,fleurs,READ,نیوی کا روایتی کام اس بات کو یقینی بنانا ہے کہ آپ کا ملک اپنے لوگوں اور سازو سامان کے نقل و حمل کی صلاحیت کو برقرار رکھ پائے، جبکہ اسی اثناء میں، آپ کے دشمن کی جانب سے اپنے لوگوں اور سازو سامان کی نقل و حمل کی صلاحیت میں رخنہ بھی ڈال سکے۔,/kaggle/working/eval_audio/fleurs_00378.wav,18.6
+fleurs_00379,fleurs,READ,اسی طرح، ایک شینگن ویزے کا حامل ہونے سے آپ کو ہر شینگن رکن ملک کے ویزے کے لیے علیحدہ علیحدہ درخواست دینے کی ضرورت نہیں، اسطرح اس سے وقت، پیسے اور کاغذی کاروائی کی بچت ہوتی ہے۔,/kaggle/working/eval_audio/fleurs_00379.wav,15.12
+fleurs_00380,fleurs,READ,ہم اپنے گھر پودوں سے بناتے ہیں اور اپنے کپڑے پودوں سے تیار کرتے ہیں۔ زیادہ تر کھانے جو ہم کھاتے ہیں پودوں سے تیار ہوتے ہیں۔ پودوں کے بغیر جانور زندہ نہیں رہ سکتے۔,/kaggle/working/eval_audio/fleurs_00380.wav,9.84
+fleurs_00381,fleurs,READ,کُچھ علاقوں میں، ایک منٹ کے لیے پانی ابالنا کافی ہے، کُچھ اور جگہوں پر، بہت سے منٹ درکار ہیں۔,/kaggle/working/eval_audio/fleurs_00381.wav,7.08
+fleurs_00382,fleurs,READ,اس کمپلیکس کے کناروں پر اکثرت عمارات کی دوبارہ تعمیر ہوئی ہے تاکہ ٹورسٹس کو صحیح پتہ چل سکے کہ وہ اصلاً کیسی تھیں۔,/kaggle/working/eval_audio/fleurs_00382.wav,7.74
+fleurs_00383,fleurs,READ,جنگ ختم ہونے کے دو سال بعد سابق اتحادی آپس میں دشمن ہو گئے اور سرد جنگ شروع ہو گئی۔,/kaggle/working/eval_audio/fleurs_00383.wav,6.66
+fleurs_00384,fleurs,READ,یہ نظریات اس سے بحث کرتے ہیں کہ وہ کیا عوامل ہیں جو بعض اشخاص کو ان باتوں کے کرنے پر آمادہ کرتے ہیں جن کو وہ کرتے ہیں اور ان کے ماحول کی وہ کیا اشیاء ہیں جو ان کو بعض اشیاء کے کرنے یا نہ کرنے پر آمادہ کرتی ہیں۔,/kaggle/working/eval_audio/fleurs_00384.wav,13.8
+fleurs_00385,fleurs,READ,پل کے نیچے کا عمودی کلیرنس 15 میٹرس کا ہے۔ اس کی تعمیر اگست 2011 میں مکمل ہوئی، یہ مارچ 2017 تک ٹریفک کیلئے نہیں کھولا گیا تھا۔,/kaggle/working/eval_audio/fleurs_00385.wav,11.16
+fleurs_00386,fleurs,READ,اگر آپ دیہی سڑکوں پر ڈرائیونگ کی عادی نہیں ہے تو آپ الرٹ رہیں: ان راستوں میں اونچ نیچ، تنگ لین اور اچانک تیز موڑ زیادہ ہوتے ہیں۔,/kaggle/working/eval_audio/fleurs_00386.wav,8.46
+fleurs_00387,fleurs,READ,نیکسٹ جین ایک ایسا نظام ہے جو کہ ایف اے اے کے دعوؤں سے ہوائی جہاز کو چھوٹے راستوں پر پرواز کرنے کی اجازت دیتا ہے جس سے وہ ہر سال لاکھوں گیلن ایندھن بچاتے ہیں اور کاربن کے اخراج کو کم کرتے ہیں۔,/kaggle/working/eval_audio/fleurs_00387.wav,13.98
+fleurs_00388,fleurs,READ,ویٹکن سٹی کی آبادی تقریباً 800 ہے۔ یہ دینا کا سب سے چھوٹا آزاد ملک ہے جس کی آبادی کمترین ہے۔,/kaggle/working/eval_audio/fleurs_00388.wav,7.92
+fleurs_00389,fleurs,READ,لیکن کپتان کی وکٹ گرنے کے بعد انڈیا نے فقط 36 رن بنا کر7 وکٹیں گنوا کر اننگز کا خاتمہ کیا۔,/kaggle/working/eval_audio/fleurs_00389.wav,6.72
+fleurs_00390,fleurs,READ,جنگلی بچوں کو چھوڑ دیے جانے یا بھاگنے سے پھلے شدید بدسلوکی یا صدمہ کا سامنا کرنا پڑا ہوگا۔,/kaggle/working/eval_audio/fleurs_00390.wav,6.12
+fleurs_00391,fleurs,READ,ویڈیو ریکارڈنگ کے استعمال کے نتیجے میں مائکرو ایکسپریشن، اور چند خفیف سیکنڈوں تک رہنے والی چہرے کی حرکات و سکنات کی تشریح میں اہم انکشافات ہوئے ہیں۔,/kaggle/working/eval_audio/fleurs_00391.wav,12.0
+fleurs_00392,fleurs,READ,انسان عہدِ عتیق سے سونے،   چاندی ، تانبے جیسے بنیادی کیمیاوی عناصر سے واقف رہا ہے، کیوں کہ ان عناصر کو عالمِ طبیعی میں ان کی اصلی شکل میں دریافت کیا جاسکتا اور نسبۃً بدوی طرز کے اوزار سے ان کی کان کنی کی جا سکتی ہے۔,/kaggle/working/eval_audio/fleurs_00392.wav,14.4
+fleurs_00393,fleurs,READ,1976 تک ماچو پیچو کا تیس فیصد حصہ بحال کر دیا گیا تھا اور آج کی تاریخ تک بحالی جاری تھی۔,/kaggle/working/eval_audio/fleurs_00393.wav,9.36
+fleurs_00394,fleurs,READ,نیکسٹ جین ایک ایسا نظام ہے جو کہ ایف اے اے کے دعوؤں سے ہوائی جہاز کو چھوٹے راستوں پر پرواز کرنے کی اجازت دیتا ہے جس سے وہ ہر سال لاکھوں گیلن ایندھن بچاتے ہیں اور کاربن کے اخراج کو کم کرتے ہیں۔,/kaggle/working/eval_audio/fleurs_00394.wav,14.76
+fleurs_00395,fleurs,READ,تیز ہوائیں، اولے، زیادہ بارش اور جنگل کی آگ شدید موسم کی صورتیں اور اثرات ہیں، جیسے طوفان، سمندری طوفان، آبی خطوں اور چکرواتوں ہیں۔,/kaggle/working/eval_audio/fleurs_00395.wav,9.9
+fleurs_00396,fleurs,READ,اگر آپ نے فلم نیشنل ٹریژر دیکھی ہے، تو آپ کو گمان ہو گا کہ اعلانِ آزادی کے پشت پر ایک خزانے کا نقشہ لکھا گیا تھا۔,/kaggle/working/eval_audio/fleurs_00396.wav,8.4
+fleurs_00397,fleurs,READ,تبتی مراقبے کا مرکزی نقطہ دیوتا یوگا ہے۔ مختلف دیوتاوں کے تصور سے توانائی کے چینلز صاف ہوجاتے ہیں، چکر متحرک ہوجاتے ہیں اور روشن خیال شعور پیدا ہوتا ہے۔,/kaggle/working/eval_audio/fleurs_00397.wav,10.92
+fleurs_00398,fleurs,READ,آپ کے ہاتھ پر موجود نمی بیرونی سطح کے خلاف ردعمل ظاہر کرے گی، جس سے سنسناہٹ سی محسوس ہو گی اور ایک خول نما شئے بنا دے گی۔,/kaggle/working/eval_audio/fleurs_00398.wav,9.96
+fleurs_00399,fleurs,READ,پودے فوٹوسینتھیسزکے ذریعہ اپنا کھانا دھوپ میں بناتے ہیں۔ وہ سایہ بھی مہیا کرتے ہیں۔,/kaggle/working/eval_audio/fleurs_00399.wav,7.44
+fleurs_00400,fleurs,READ,بلاگوں کا مناسب استعمال طلبہ کو مزید تجزیاتی اور تنقیدی ہونے میں مددگار ہو سکتا ہے، انٹرنیٹ پر موجود مواد کو سرگرمی سے بروئے کار لاکر طلبہ دوسروں کی تحریروں کے تناظر میں اپنی حیثیت کا تعین کرنے کے ساتھ ہی مخصوص قضیے پر اپنے اپنے نقطہ نظر کی خاکہ سازي کرسکتے ہیں (اوراوک، 2002)۔,/kaggle/working/eval_audio/fleurs_00400.wav,18.66
+fleurs_00401,fleurs,READ,یوروپ نسبتا چھوٹا بر اعظم ہے لیکن بڑی تعداد میں وہاں آزاد ممالک ہیں۔ عام صورتحال میں متعدد ممالک میں سفر کرنے کا مطلب ہے کہ آپ کو ویزا اور پاسپورٹ کنٹرول کی درخواست متعدد بار دینی پڑے گی۔,/kaggle/working/eval_audio/fleurs_00401.wav,12.0
+fleurs_00402,fleurs,READ,اس لئے کہا جاتا ہے کہ اس شکل کا آسپیکٹ ریشیو (سب سے سادہ مجموعی نمبر ریشیو حاصل کرنے کے لئے بارہ سے تقسیم دے کر) 3:2 ہوتا ہے۔,/kaggle/working/eval_audio/fleurs_00402.wav,12.54
+fleurs_00403,fleurs,READ,اولیور سیکس نے اپنے اخبار دی پریزیڈنٹ اسپیچ میں، اشارہ دیا کہ ایسے افراد جو دماغ میں نقص ہونے کی وجہ سے بات چیت سمجھنے کے قابل نہیں ہوتے ہیں وہ کیسے اخلاص کا درست طریقے سے اندازہ لگانے کے قابل ہیں۔,/kaggle/working/eval_audio/fleurs_00403.wav,11.76
+fleurs_00404,fleurs,READ,بارسلونا کی سرکاری زبانیں کٹالن اور اسپینش ہے۔ تقریبا نصف لوگ کٹالن بولنے کو ترجیح دیتے ہیں، زیادہ تر لوگ اس زبان کو سمجھتے ہیں اور عملی طور پر ہر ایک اسپنش جانتا ہے۔,/kaggle/working/eval_audio/fleurs_00404.wav,11.46
+fleurs_00405,fleurs,READ,یہ کرسٹ نزدیکی جانب تقریباً 70 کلومیٹر دبیز ہے اور دوسری جانب 100 کلومیٹر دبیز ہے۔,/kaggle/working/eval_audio/fleurs_00405.wav,5.46
+fleurs_00406,fleurs,READ,جس عہد میں یہ واقعات پیش آئے اسے عام طور پر 11ویں، 12ویں، اور 13ویں صدی (1000–1300عیسوی) میں یوروپی تاریخ عہد کا قرون وسطی کہا جاتا ہے۔,/kaggle/working/eval_audio/fleurs_00406.wav,9.36
+fleurs_00407,fleurs,READ,کچھ لوگوں کو لگا کہ وہ صحیح تھے لیکن بہت سے لوگوں کو اس کے برخلاف لگتا ہے؛ کہ شمسی نظام زمین کے ارد گرد گھومتا ہے، بشمول سورج ( اور دیگر ستارے بھی)۔,/kaggle/working/eval_audio/fleurs_00407.wav,9.24
+fleurs_00408,fleurs,READ,ما‎‎ؤتحریک کے زیر اہتمام آزادی کی جدوجہد کے دوران شہر میں ایک پُر امن اجتماع کے نتیجے میں پیروماؤنٹ کے سربراہ ٹوپوا تماسیس لیلوفی سوم کی ہلاکت ہوئی۔,/kaggle/working/eval_audio/fleurs_00408.wav,10.86
+fleurs_00409,fleurs,READ,جبکہ وہ ایک ہسپتال میں کام کرتا تھا، لیجن نے قبل از وقت ولادت پر اپنے فارغ وقت میں تفشیش شروع کر دی۔,/kaggle/working/eval_audio/fleurs_00409.wav,6.96
+fleurs_00410,fleurs,READ,اس قطار میں مردوں کو ٹخنے ڈھکنے والا پائجامہ زیب تن کرنا ضروری ہوتا ہے۔,/kaggle/working/eval_audio/fleurs_00410.wav,7.08
+fleurs_00411,fleurs,READ,مداگاسکر انتہائی بڑا ہے، اور جب بات جنگلی حیات کی آتی ہے تو وہ بذات خود ایک برہ اعظم ہے۔,/kaggle/working/eval_audio/fleurs_00411.wav,8.7
+fleurs_00412,fleurs,READ,پرامڈ ساؤنڈ اور لائٹ شو بچوں کیلئے اس علاقے میں دلچسپ چیزوں میں سے ایک ہے۔,/kaggle/working/eval_audio/fleurs_00412.wav,6.84
+fleurs_00413,fleurs,READ,ان کے یہاں عموماً مخصوص اطعمہ، مشروبات اور ترفیہات کی آفرس ہوتی ہیں تاکہ مہمانوں کا موڈ اچھا رہے اور وہ اس مقام پر قیام کرتے رہیں۔,/kaggle/working/eval_audio/fleurs_00413.wav,10.38
+fleurs_00414,fleurs,READ,یہ بیان کرتا ہے کہ رئیسی موضوع کا موثر ترین مقام لائنوں کا وہ تقاطع ہے جو عکس کو عمودی اور افقی طور سے تین حصوں منقسم کرتا ہے۔,/kaggle/working/eval_audio/fleurs_00414.wav,11.16
+fleurs_00415,fleurs,READ,ارسطو فلسفی نے یہ نظریہ پیش کیا کہ ہر چیز عناصر اربعہ میں سے ایک یا ایک سے زائد عناصر کے مرکب سے بنی ہوتی ہے۔ وہ مٹی، پانی ، ہوا اور آگ ہیں۔,/kaggle/working/eval_audio/fleurs_00415.wav,11.52
+fleurs_00416,fleurs,READ,سن 1963ء میں ڈیم کی تعمیر کے بعد، موسمی سیلاب جو دریا بھر میں تلچھٹ پھیلاتے ہیں، کو روک دیا گیا تھا۔,/kaggle/working/eval_audio/fleurs_00416.wav,10.26
+fleurs_00417,fleurs,READ,آپیا سموآ کا دار الحکومت ہے۔ یہ شہر اُپولو جزیرہ میں آباد ہے اور اس کی آبادی چالیس ہزار40،000 کے اندر ہے۔,/kaggle/working/eval_audio/fleurs_00417.wav,7.98
+fleurs_00418,fleurs,READ,امریکی جمناسٹکس امریکی اسٹیٹ اولمپک کمیٹی کے مکتوب کی تائید کرتی ہے اور ہمارے سبھی ایتھلیٹوں کیلئے محفوظ ماحول کو فروغ دینے کیلئے اولمپک فیملی کی مطلق ضروریات کو تسلیم کرتی ہے۔,/kaggle/working/eval_audio/fleurs_00418.wav,11.04
+fleurs_00419,fleurs,READ,درمیانی درجہ کے بیٹس مین سچن ٹنڈولکر اور راہول ڈریوڈ نے اچھی کارکردگی دکھائی اور انہوں نے مل کر سو رن بنائے۔,/kaggle/working/eval_audio/fleurs_00419.wav,7.2
+fleurs_00420,fleurs,READ,اکثر تقلیدی چرچ ایسٹر کی تعطیل میں شنبہ کی رات شب بیداری کرتے ہیں، آدھی رات ہوتے یی تمام عبادت گزار مسیح کے دوبارہ زندہ ہونے کا جشن مناتے ہیں۔,/kaggle/working/eval_audio/fleurs_00420.wav,11.04
+fleurs_00421,fleurs,READ,سب سے پہلے، زیادہ تر سوار سواری کے ایسے جوتے پہنتے ہیں جس میں لمبی ایڑھی ہو، ہموار ہو، کافی تنگ ہو اور تنہا ہو۔,/kaggle/working/eval_audio/fleurs_00421.wav,8.16
+fleurs_00422,fleurs,READ,ہم اپنے گھر پودوں سے بناتے ہیں اور اپنے کپڑے پودوں سے تیار کرتے ہیں۔ زیادہ تر کھانے جو ہم کھاتے ہیں پودوں سے تیار ہوتے ہیں۔ پودوں کے بغیر جانور زندہ نہیں رہ سکتے۔,/kaggle/working/eval_audio/fleurs_00422.wav,9.36
+fleurs_00423,fleurs,READ,یہ کسی کیلئے ایک وائلڈ کارڈ خریدنے کے لحاظ سے بھی فائدہ مند ہوسکتا ہے، جو جنوبی افریقہ کے پارکوں کے انتخاب یا جنوبی افریقہ کے تمام قومی پارکوں میں داخلہ فراہم کرتا ہے۔,/kaggle/working/eval_audio/fleurs_00423.wav,12.24
+fleurs_00424,fleurs,READ,سائنس کے تمام امور بشمول نفسیات پر ارسٹوٹل کے نظریے تسلیم کیے گئے تھے۔,/kaggle/working/eval_audio/fleurs_00424.wav,5.4
+fleurs_00425,fleurs,READ,رومانویت میں ثقافتی عزم کا ایک بہت بڑا عنصر ہوتا ہے، جو گوئٹے، گوتلیب فشتے اور شِلیجل جیسے قلمکاروں سے اخذ کیا گیا ہے۔,/kaggle/working/eval_audio/fleurs_00425.wav,9.18
+fleurs_00426,fleurs,READ,اسے کیمیاء کی پی ایچ کہا جاتا ہے۔ آپ سرخ گوبھی جوس کا استعمال کرتے ہوئے ایک انڈیکیٹر بناسکتے ہیں۔,/kaggle/working/eval_audio/fleurs_00426.wav,7.2
+fleurs_00427,fleurs,READ,حادثہ ہونے کے بعد، گبسن کو ایک ہسپتال تک پہنچایا گیا مگر وہ کُچھ دیر بعد ہی مرگیا۔,/kaggle/working/eval_audio/fleurs_00427.wav,7.2
+fleurs_00428,fleurs,READ,اکتوبر میں شروع ہونے والے حکومت مخالف مظاہروں پر مارٹیلی کا ردعمل کمیشن تھا۔,/kaggle/working/eval_audio/fleurs_00428.wav,6.6
+fleurs_00429,fleurs,READ,یہ شہر افریقہ میں کچھ بھڑکیلے پہاڑی گوریلا کا سراغ لگانے کے ساتھ نائراگونگو آتش فشاں پر چڑھنے کی چوکی بھی ہے۔,/kaggle/working/eval_audio/fleurs_00429.wav,7.56
+fleurs_00430,fleurs,READ,یہ تقریبا 400 عیسوی میں شروع عیش و عشرت کے محورکے طور پر جانا جاتا ہے اور یہ 1100 ویں عیسوی تک قائم رہا۔,/kaggle/working/eval_audio/fleurs_00430.wav,8.4
+fleurs_00431,fleurs,READ,وہ تقریبا سارے ریتیلے ساحل ہیں جو تیراکی کے لیے محفوظ ہیں، اور زیادہ ترمیں سایہ ہوتا ہے جو کہ پوہوتکاوا کے درخت فراہم کرتا ہے۔,/kaggle/working/eval_audio/fleurs_00431.wav,9.18
+fleurs_00432,fleurs,READ,ممکن ہے کہ افراد اس امر کی توقع نہ رکھتے ہوں کہ گھر واپس جانے والے مسافروں کے لیے صبر اور سمجھ بوجھ بھی ضروری ہے۔,/kaggle/working/eval_audio/fleurs_00432.wav,6.96
+fleurs_00433,fleurs,READ,شمالی مریاناز ایمرجنسی منیجمنٹ دفتر نے کہا ہے کہ ملک میں کسی طرح کا نقصان نہیں ہوا ہے۔,/kaggle/working/eval_audio/fleurs_00433.wav,6.78
+fleurs_00434,fleurs,READ,یہ اس سے متعلق ہے لیکن عام طور پر الپائن اسٹائل ایسکی ٹور یا کوہ پیمائی اس میں شامل نہیں ہے، آخر الذکر کو ڈھلوان خطے میں کیا جاتا ہے اور اس میں زیادہ سخت ایسکی اور جوتے کی ضرورت پڑتی ہے۔,/kaggle/working/eval_audio/fleurs_00434.wav,16.32
+fleurs_00435,fleurs,READ,انسان عہدِ عتیق سے سونے،   چاندی ، تانبے جیسے بنیادی کیمیاوی عناصر سے واقف رہا ہے، کیوں کہ ان عناصر کو عالمِ طبیعی میں ان کی اصلی شکل میں دریافت کیا جاسکتا اور نسبۃً بدوی طرز کے اوزار سے ان کی کان کنی کی جا سکتی ہے۔,/kaggle/working/eval_audio/fleurs_00435.wav,20.88
+fleurs_00436,fleurs,READ,جو کوئی اونچے ارض البلد میں گاڑی چلانے جا رہا ہو یا پہاڑیوں سے گزر رہا ہو، انہیں ممکنہ برف باری، آئس، یا منجمد کرنے والے درجہ حرارت کا خیال رکھنا چاہئے۔,/kaggle/working/eval_audio/fleurs_00436.wav,10.38
+fleurs_00437,fleurs,READ,ان کے منظم دفاع، بال ہینڈلنگ کی مہارت اور عمدہ ٹیم ورک نے انھیں پامردی سے کھڑے ہونے کا حوصلہ دیا اور یہ بات واضح ہوگئی کہ یہی ٹیم شکست دینے والی ہے۔,/kaggle/working/eval_audio/fleurs_00437.wav,13.68
+fleurs_00438,fleurs,READ,یہ کرسٹ نزدیکی جانب تقریباً 70 کلومیٹر دبیز ہے اور دوسری جانب 100 کلومیٹر دبیز ہے۔,/kaggle/working/eval_audio/fleurs_00438.wav,5.4
+fleurs_00439,fleurs,READ,اُتاوا کناڈا کی دلکشی، دو زبانی دارالحکومت ہے اور وہاں متعدد آرٹ گیلریاں اور عجائب گھر ہیں جو کناڈا کے ماضی اور حال کی عکاس ہیں۔,/kaggle/working/eval_audio/fleurs_00439.wav,10.8
+fleurs_00440,fleurs,READ,باہری جزیروں کے کریڈٹ کارڈ غالبا تسلیم نہیں کیے جائیں گے، حالانکہ برطانیہ، یوروپ اور امریکی کرنسی لی جاسکتی ہے؛ قابل قبول ادائیگی طریقہ کا تعین کرنے کیلئے مالکان سے پیشگی معلومات حاصل کر لیں۔,/kaggle/working/eval_audio/fleurs_00440.wav,13.56
+fleurs_00441,fleurs,READ,آسٹریلیا کے مائیکل گورلی نے مردوں کے اسٹینڈنگ سوپر- جی میں گیارہواں مقام حاصل کیا جب کہ مردوں کے سیٹنگ سوپر-جی میں چیک کے حریف اولڈریچ جیلنیک چھٹے مقام پر رہے۔,/kaggle/working/eval_audio/fleurs_00441.wav,11.94
+fleurs_00442,fleurs,READ,ہاٹ چاکلیٹ بلجین معیار کی ہے فروٹ جوس مہنگا ہے لیکن خوب ہے۔,/kaggle/working/eval_audio/fleurs_00442.wav,4.32
+fleurs_00443,fleurs,READ,مشرق وسطی کے گرم ماحول میں گھر اتنے اہم نہیں تھے۔,/kaggle/working/eval_audio/fleurs_00443.wav,5.04
+fleurs_00444,fleurs,READ,یہ سمجھدار معلوم ہوتا ہے، کیوں کہ زمین ایسا محسوس نہیں کرتی ہے کہ جیسے وہ حرکت کررہی ہے، کیا ایسا کرتی ہے؟,/kaggle/working/eval_audio/fleurs_00444.wav,7.08
+fleurs_00445,fleurs,READ,ان کے پیروں میں چھلکے اور پنجے ہوتے ہیں، وہ انڈے دیتے ہیں، اور وہ اپنی پچھلی دونوں ٹانگوں پر ٹی- ریکس کے مانند چلتے ہیں۔,/kaggle/working/eval_audio/fleurs_00445.wav,9.24
+fleurs_00446,fleurs,READ,مسافروں کو پُر زور نصیحت کی جاتی ہے کہ وہ اپنے منطقہ کو لاحق ہونے والے شدید موسم کے خطرہ سے با خبر رہیں جو ان کے سفر کے پلان کو متاثر کر سکتا ہے۔,/kaggle/working/eval_audio/fleurs_00446.wav,10.56
+fleurs_00447,fleurs,READ,امریکی کارپس آف انجینئرس نے اندازہ کیا ہے کہ 6 انچ بارش کے نتیجے میں پہلے سے خراب نالیوں کے باندھ ٹوٹ سکتے ہیں۔,/kaggle/working/eval_audio/fleurs_00447.wav,7.32
+fleurs_00448,fleurs,READ,توار کے دن کے آخر میں، امریکہ کے صدر ڈونلڈ ٹرمپ نے پریس سکریٹری کے ذریعہ ایک بیان میں اعلان کیا کہ امریکی فوج شام چھوڑ دیں گی۔,/kaggle/working/eval_audio/fleurs_00448.wav,8.94
+fleurs_00449,fleurs,READ,اسی مہینہ ایک دوسرا طیارہ مشاد میں رنوے سے آگے نکل گیا اور دیوار سے ٹکرا گیا، جسمیں سترہ لوگ مارے گئے۔,/kaggle/working/eval_audio/fleurs_00449.wav,6.9
+fleurs_00450,fleurs,READ,پھر بھی، حکام سے صلاح و مشورہ لیں، تمام علامات کی تعمیل کریں، اور حفاظتی انتباہات پر مکمل توجہ دیں۔,/kaggle/working/eval_audio/fleurs_00450.wav,7.68
+fleurs_00451,fleurs,READ,یہ تحقیق پرندوں میں پروں کے ارتقاء کا ادراک بھی فراہم کرتی ہے۔,/kaggle/working/eval_audio/fleurs_00451.wav,4.8
+fleurs_00452,fleurs,READ,ہانگ کانگ کا بہترین نظارہ کرنے کے لئے جزیرہ کو چھوڑو اور اس کے  بلمقابل کولون واٹر فرنٹ پر جاؤ۔,/kaggle/working/eval_audio/fleurs_00452.wav,7.14
+fleurs_00453,fleurs,READ,اس کی 78 سفارشات میں سے پہلی یہ ہے کہ دشمنوں کی مداخلتوں سے عراق کی سرحدوں کو محفوظ بنانے اور اپنے پڑوسیوں سے دوبارہ سفارتی تعلقات قائم کرنے کے لئے اس سال کے اختتام سے قبل ایک نیا سفارتی اقدام کیا جائے,/kaggle/working/eval_audio/fleurs_00453.wav,16.38
+fleurs_00454,fleurs,READ,منسوخی کی پالیسیاں مختلف ہوتی ہیں، لیکن مارچ کے آخر سے زیادہ تر کورونا وائرس پر مبنی پالیسی جولائی 2020 تک توسیع نہیں ہوتی ہے، جب اولمپک کو منسوخ کرنے کا فیصلہ کیا گیا تھا۔,/kaggle/working/eval_audio/fleurs_00454.wav,11.16
+fleurs_00455,fleurs,READ,ہم USOC کے اس بیان سے متفق ہیں کہ ہمارے کھلاڑیوں اور ان کے کلبوں کے مفادات کی بہتر تکمیل اس صورت میں ہو سکتی کہ ہم اپنی تنظیم ہیں با معنی تغُّیرات لائیں بہ نسبت اس کے کہ سرٹیفیکیشن کو لغو کیا جائے۔,/kaggle/working/eval_audio/fleurs_00455.wav,13.68
+fleurs_00456,fleurs,READ,کچھ تفریحی بحری سفر کے کتابچوں میں برلن، جرمنی شامل ہے۔ جیسا کہ آپ اوپر نقشے میں دیکھ سکتے ہیں، برلن سمندر کے قریب نہیں ہے اور شہر کا دورہ بحری سفر کی قیمت میں شامل نہیں ہے۔,/kaggle/working/eval_audio/fleurs_00456.wav,13.92
+fleurs_00457,fleurs,READ,جرمنی کی بہت سی بیک کردہ اشیاء میں بادام، اخروٹ اور دیگر درختوں کے گری دار میوے بھی شامل ہوتے ہیں۔ مقبول کیک کی اکثر و بیشتر ایک کپ تیز کافی کے ساتھ خاص طور پر اچھی طرح جوڑی بنتی ہے۔,/kaggle/working/eval_audio/fleurs_00457.wav,12.48
+fleurs_00458,fleurs,READ,تکنیکی جبریت کی بیشتر تشریحات دو عام نظریات میں مشترک ہوتی ہیں: یہ کہ ٹیکنالوجی کی ترقی بذات خود ایک ایسے راستے کی پیروی کرتی ہے جو تہذیبی یا سیاسی اثر سے بالا تر ہوتی ہے، اور اس کے بدلے میں ٹیکنالوجی معاشروں پر ایسے اثرات مرتب کرتی ہے جو سماجی طور پر مشروط ہونے کے بجائے موروثی ہوتے ہیں۔,/kaggle/working/eval_audio/fleurs_00458.wav,16.44
+fleurs_00459,fleurs,READ,جب یہ اکثر ایک غلط متعصب نظریہ ہے، پیرس میں جانے کا سب سے بہترین طریقہ اچھا رویہ پیش کرنا اور ایسے شخص کی طرح عمل کرنا ہے جس کی پرورش اچھی ہوئی ہو۔ یہ چیز سفر کو قابل لحاظ حد تک آسان بنا دے گی۔,/kaggle/working/eval_audio/fleurs_00459.wav,18.12
+fleurs_00460,fleurs,READ,وہ بہت سے ممالک کے لئے بینک نوٹ کی کندہ کاری میں بھی مصروف تھا، اس کے کام کی حالیہ مثالوں میں سے کینیڈا کے نئے 5$ اور 100$ کے نوٹوں کے سامنے والے حصے پر وزیر اعظم کی تصویر بنانا شامل ہے-,/kaggle/working/eval_audio/fleurs_00460.wav,13.56
+fleurs_00461,fleurs,READ,آپ اپنی حکومت کے علاوہ دوسری حکومتوں کا مشورہ بھی لینا چاہ سکتے ہیں، لیکن ان کا مشورہ ان کے اپنے شہریوں کے لئے ہوتا ہے۔,/kaggle/working/eval_audio/fleurs_00461.wav,7.68
+fleurs_00462,fleurs,READ,دور دراز علاقوں میں بیشتر جدید تحقیقی دوربین کی ماحول دوست حالات کے ساتھ  زبردست سہولیات موجود ہیں۔,/kaggle/working/eval_audio/fleurs_00462.wav,7.08
+fleurs_00463,fleurs,READ,قدیم چین میں مختلف ادوار کو ظاہر کرنے کا منفرد طریقہ موجود تھا؛ چین کا ہر دور یا ہر خاندان جو برسرِ اقتدار رہا ایک امتیازی شاہی گھرانہ تھا۔,/kaggle/working/eval_audio/fleurs_00463.wav,10.56
+fleurs_00464,fleurs,READ,تمام جنوبی افریقی نیشنل پارکوں کی طرح، اس پارک کے لئے بھی یومیہ تحفظ اور انٹری کی فیس ہے۔,/kaggle/working/eval_audio/fleurs_00464.wav,6.84
+fleurs_00465,fleurs,READ,قرون وسطی کے آخر میں مغربی یوروپ نے اپنے طرز کو ترقی دینا شروع کیا۔ اس وقت کی سب سے بڑی ترقیوں میں سے ایک کا وجود صلیبی لوگوں کے کپڑے کو جکڑنے کیلئے بٹن کے استعمال کے چلن کو عام کرنا تھا۔,/kaggle/working/eval_audio/fleurs_00465.wav,11.76
+fleurs_00466,fleurs,READ,یہ رپورٹ عراق کی سمت ایگزیکٹیو کی پالیسی کے ہر پہلو پر نکتہ چیں ہے اور وہ فوری طور سے جہت کی تبدیلی پر زور دیتی ہے۔,/kaggle/working/eval_audio/fleurs_00466.wav,9.6
+fleurs_00467,fleurs,READ,اس سے گیم کھیلنے والے اس قابل ہو جائیں گے کہ ڈیوائس کو ہوا میں ہلا کر ویڈیو گیمز کے افعال و حرکات کو کنٹرول کر سکیں۔,/kaggle/working/eval_audio/fleurs_00467.wav,6.84
+fleurs_00468,fleurs,READ,اس کا استقبال سنگاپور کے نائب وزیر اعظم وونگ کان سینگ کی جانب سے کیا گیا اور سنگاپور کے وزیر اعظم لی سین لونگ کے ساتھ تجارت اور دہشت گردی کے امور پر بات چیت ہوئی۔,/kaggle/working/eval_audio/fleurs_00468.wav,10.2
+fleurs_00469,fleurs,READ,اسکے فولڈنگ سیکھنے کا ایک طریقہ نہیں ہے، بلکہ یہ ان افراد کو مدد فراہم کرتا ہے جو ایک نئے کمپیوٹر پروگرام کا استعمال کرنے یا ایک نیا پروجیکٹ شروع کرنے جیسے سیکھنے کے ایک نئے تجربے سے گذر رہے ہیں۔,/kaggle/working/eval_audio/fleurs_00469.wav,12.12
+fleurs_00470,fleurs,READ,اگر آپ ایکشن کو بالکل قریب سے دیکھنا چاہتے ہیں تو آپ کو موسیقی کے قریب کیمپنگ کے مقام پر جگہ پانے کیلئے جلدی جانا ہوگا۔,/kaggle/working/eval_audio/fleurs_00470.wav,7.86
+fleurs_00471,fleurs,READ,ہائڈروجن برق پارے وہ پروٹون ہیں جن کے الیکٹرون انہیں الگ کرتے ہیں (چونکہ ہائڈروجن ایٹمز میں ایک پروٹون اور ایک الیکٹرون پر مشتمل ہوتے ہیں)۔,/kaggle/working/eval_audio/fleurs_00471.wav,8.94
+fleurs_00472,fleurs,READ,اٹالین بھی روزمرہ بولی جانے والی زبان ہے جسے کافی سارے لوگ جو ریاست میں کام کرتے ہیں، استعمال کرتے ہیں جبکہ لاطینی زبان اکثر مذہبی تقریبات میں استعمال ہوتی ہے۔,/kaggle/working/eval_audio/fleurs_00472.wav,9.84
+fleurs_00473,fleurs,READ,دوسرے ممالک کے مسافروں کو بھاری ٹیکس دینے کا پابند کر کے بعض اوقات معقول مقدار میں رقم بچائی جا سکتی ہے، خاص طور پر تمباکو اور شراب جیسی مشروبات پر۔,/kaggle/working/eval_audio/fleurs_00473.wav,10.68
+fleurs_00474,fleurs,READ,یہ کسی کیلئے ایک وائلڈ کارڈ خریدنے کے لحاظ سے بھی فائدہ مند ہوسکتا ہے، جو جنوبی افریقہ کے پارکوں کے انتخاب یا جنوبی افریقہ کے تمام قومی پارکوں میں داخلہ فراہم کرتا ہے۔,/kaggle/working/eval_audio/fleurs_00474.wav,10.68
+fleurs_00475,fleurs,READ,اگرچہ گوما معقول حد تک محفوظ ہے، تاہم گوما سے باہر کسی بھی قسم کے دوروں پر شمالی کیوو صوبے میں جاری لڑائی کی حالت کو سمجھنے کے لیے تحقیقات ہونی چاہئیں۔,/kaggle/working/eval_audio/fleurs_00475.wav,10.26
+fleurs_00476,fleurs,READ,کاسا بلانکا پورس مراکش میں خریداری کرنے کے لئے سب سے کم پسندیدہ مقامات میں سے ایک ہے۔,/kaggle/working/eval_audio/fleurs_00476.wav,6.6
+fleurs_00477,fleurs,READ,ایک تہذیب وہ واحد ثقافت ہے جو افراد کے ایک مخصوص گروہ مشترکہ طور پر اپناتے ہیں جو تعاون کرنے والے انداز میں رہتے اور کام کرتے ہیں، ایک معاشرہ,/kaggle/working/eval_audio/fleurs_00477.wav,9.84
+fleurs_00478,fleurs,READ,خواتین: یہ سفارش کی جاتی ہے کہ سفرکرنے والی تمام خواتین خود کو شادی شدہ بتائیں قطعِ نظر اپنی واقعی ازدواجی حالت کے۔,/kaggle/working/eval_audio/fleurs_00478.wav,9.24
+fleurs_00479,fleurs,READ,"اس نے مزید کہا کہ، ""تاہم، ان سے اس ذمہ داری کا نا پوچھا جائے، جو ان کی ترقی کے مرحلے، فرض اور صلاحییتوں سے آگے بڑھ گئے ہیں۔""",/kaggle/working/eval_audio/fleurs_00479.wav,9.9
+fleurs_00480,fleurs,READ,ایلویس بنیادی طور پر دو یا دو سے زیادہ دھاتوں کا مرکب ہوتا ہے۔ یہ مت بھولئے کہ کیمیائی دوری جدول پر بہت سے عناصر موجود ہوتے ہیں۔,/kaggle/working/eval_audio/fleurs_00480.wav,8.7
+fleurs_00481,fleurs,READ,"تاہم، ان منصوبوں کو راتوں رات اس وقت ترک کر دیا گیا جب سویت یونین ریڈ آرمی کے 800,000 سے زیادہ افواج داخل ہوگئی اور ریگا امن معاہدہ، سویت- پولش عدم جارحیت معاہدہ، اور دیگر بین الاقوامی، دوطرفہ اور کثیرالجہتی معاہدوں کی خلاف ورزی میں پولینڈ کے مشرقی خطوں میں حملے کرنے کےبعد بیلا رسین اور یوکرینین محاذ تشکیل دیا۔",/kaggle/working/eval_audio/fleurs_00481.wav,22.02
+fleurs_00482,fleurs,READ,امریکی جمناسٹکس اور یو ایس او سی کا ایک ہی ہدف ہے- جمناسٹکس اور دیگر کھیلوں کو ایتھلیٹوں کیلئے ممکنہ حد تک محفوظ بنانا، تاکہ وہ اپنے خوابوں کو محفوظ، مثبت اور با اختیار ماحول میں شرمندہ تعبیر کرسکیں۔,/kaggle/working/eval_audio/fleurs_00482.wav,13.38
+fleurs_00483,fleurs,READ,پودے وہ آکسیجن چھوڑتے ہیں جسے انسان سونگھتا ہے، اور وہ انسانوں کے ذریعہ باہر چھوڑے گئے (سانس کے ذریعہ باہر چھوڑے گئے) کاربن ڈائی آکسائڈ اپنے اندر جذب کرتا ہے۔,/kaggle/working/eval_audio/fleurs_00483.wav,11.64
+fleurs_00484,fleurs,READ,آگ سے بچاؤ کے عملے نے آخرکار رات 11:35 پر آگ پر قابو پا لیا۔,/kaggle/working/eval_audio/fleurs_00484.wav,6.12
+fleurs_00485,fleurs,READ,ساتھی پہلوانوں نے بھی لونا کو خراجِ عقیدت پیش کیا۔,/kaggle/working/eval_audio/fleurs_00485.wav,5.22
+fleurs_00486,fleurs,READ,"عام بات کریں، تو اپنے سابق ساتھیوں کی قیادت کرتے وقت منیجروں میں دو رویے ابھر سکتے ہیں ۔تصویر کا ایک رخ یہ ہے کہ وہ ""لڑکوں یا (لڑکیوں) میں سے ایک بنے رہنے"" کی کوشش کر رہا ہے۔",/kaggle/working/eval_audio/fleurs_00486.wav,12.0
+fleurs_00487,fleurs,READ,آپ اپنی حکومت کے علاوہ دوسری حکومتوں کا مشورہ بھی لینا چاہ سکتے ہیں، لیکن ان کا مشورہ ان کے اپنے شہریوں کے لئے ہوتا ہے۔,/kaggle/working/eval_audio/fleurs_00487.wav,7.56
+fleurs_00488,fleurs,READ,آخرکار، ہہت سی چھوٹے قد کی بلیاں بشمول گھریلو بلیوں کے جو بڑی تعداد میں پائے جانے والے کیڑوں مکوڑوں اور چوہوں کو کھا جاتی ہیں۔,/kaggle/working/eval_audio/fleurs_00488.wav,8.7
+fleurs_00489,fleurs,READ,یاد رکھیں کہ اصل اسٹیج پر موسیقی کا پروگرام بھلے ہی ختم ہوگیا ہو، لیکن وہاں فیسٹول کے بہت سے حصوں میں موسیقی دیر رات تک بجتی رہے گی۔,/kaggle/working/eval_audio/fleurs_00489.wav,10.38
+fleurs_00490,fleurs,READ,لوگ آج کل پیغامات کمپیوٹر اسکرین پر لکھتے ہیں، انھیں کبھی شارپنر کے قریب بھی جانے کی ضرورت نہیں پڑتی۔,/kaggle/working/eval_audio/fleurs_00490.wav,7.08
+fleurs_00491,fleurs,READ,سندربن دنیا کا سب سے بڑا ساحلی مینگروو بیلٹ ہے، جو ساحلی علاقے سے بنگلادیشی اور ہندوستان کے دور افتادہ پسماندہ علاقے میں 80 کیلو میٹر (50 میل) تک پھیلا ہوا ہے۔,/kaggle/working/eval_audio/fleurs_00491.wav,13.8
+fleurs_00492,fleurs,READ,بعد میں اسے کیمبریج کے ایڈن بروکس ہاسپیٹل میں منتقل کر دیا گیا۔,/kaggle/working/eval_audio/fleurs_00492.wav,4.68
+fleurs_00493,fleurs,READ,یہ خدمت اکثر شپنگ بشمول تفریحی کشتی نیز مہم جوؤں کے ذریعے استعمال ہوتی ہے جن کو دور کی معلومت اور آواز کی ضرورت ہوتی ہے۔,/kaggle/working/eval_audio/fleurs_00493.wav,8.16
+fleurs_00494,fleurs,READ,چیتا کی دہاڑ شیر کی بھر پور آواز والی دہاڑ جیسی نہیں، بلکہ بد مزاجی کے ساتھ چیخے گئے الفاظ سے زیادہ مشابہ ہوتی ہیں۔,/kaggle/working/eval_audio/fleurs_00494.wav,8.52
+fleurs_00495,fleurs,READ,1990ء میں اِسے صحرائی ریت کے خطرے کی وجہ سے اسے خطرے میں گھری عالمی ورثے کی جگہوں کی فہرست میں شامل کر لیا گیا۔,/kaggle/working/eval_audio/fleurs_00495.wav,8.4
+fleurs_00496,fleurs,READ,ہاربر (پیرل) بندرگاہ 1889 میں ایک بدنام زمانہ بحری معرکہ آرائی کا مقام تھا جب جرمنی، امریکہ اور برطانیہ کے سات جہازوں نے بندرگاہ چھوڑنے سے انکار کردیا۔,/kaggle/working/eval_audio/fleurs_00496.wav,15.18
+fleurs_00497,fleurs,READ,ایم ایس ایک ایسی بیماری ہے جو مرکزی اعصابی نظام پر اثر کرتی ہے جو کہ دماغ، ریڑھ کی ہڈی اور عصب بصری سے بنا ہے۔,/kaggle/working/eval_audio/fleurs_00497.wav,8.82
+fleurs_00498,fleurs,READ,یہاں اب بھی بہت سے مردو خواتین زندہ ہیں جنہوں نے یہاں زندہ رہنے کی جدوجہد کی، اور بہت سے لوگ ہیں جن کے اپنوں کا قتل کر دیا گیا، یا مرنے تک کام کرایا گیا، جیسے یہودی اور غیر یہودی۔,/kaggle/working/eval_audio/fleurs_00498.wav,14.16
+fleurs_00499,fleurs,READ,لٹوائس لیکس نیشنل پارک گھنے جنگلات سے گھرا ہے جِس میں بُنیادی طور پر سفیدے، صنوبر اور چیڑ کے درخت ہیں اور اس کی خاص بات کوہی اور خُشکی سے گِھری نباتات کا امتزاج ہے۔,/kaggle/working/eval_audio/fleurs_00499.wav,10.74
+nonspeech_00500,nonspeech,SILENCE,,/kaggle/working/eval_audio/nonspeech_00500.wav,10.192
+nonspeech_00501,nonspeech,WHITE_NOISE,,/kaggle/working/eval_audio/nonspeech_00501.wav,7.511
+nonspeech_00502,nonspeech,BROWN_NOISE,,/kaggle/working/eval_audio/nonspeech_00502.wav,7.487
+nonspeech_00503,nonspeech,MAINS_HUM,,/kaggle/working/eval_audio/nonspeech_00503.wav,10.105
+nonspeech_00504,nonspeech,TONES,,/kaggle/working/eval_audio/nonspeech_00504.wav,10.797
+nonspeech_00505,nonspeech,SILENCE,,/kaggle/working/eval_audio/nonspeech_00505.wav,5.163
+nonspeech_00506,nonspeech,WHITE_NOISE,,/kaggle/working/eval_audio/nonspeech_00506.wav,7.585
+nonspeech_00507,nonspeech,BROWN_NOISE,,/kaggle/working/eval_audio/nonspeech_00507.wav,8.305
+nonspeech_00508,nonspeech,MAINS_HUM,,/kaggle/working/eval_audio/nonspeech_00508.wav,5.383
+nonspeech_00509,nonspeech,TONES,,/kaggle/working/eval_audio/nonspeech_00509.wav,8.511
+nonspeech_00510,nonspeech,SILENCE,,/kaggle/working/eval_audio/nonspeech_00510.wav,11.034
+nonspeech_00511,nonspeech,WHITE_NOISE,,/kaggle/working/eval_audio/nonspeech_00511.wav,4.126
+nonspeech_00512,nonspeech,BROWN_NOISE,,/kaggle/working/eval_audio/nonspeech_00512.wav,4.577
+nonspeech_00513,nonspeech,MAINS_HUM,,/kaggle/working/eval_audio/nonspeech_00513.wav,10.486
+nonspeech_00514,nonspeech,TONES,,/kaggle/working/eval_audio/nonspeech_00514.wav,7.763
+nonspeech_00515,nonspeech,SILENCE,,/kaggle/working/eval_audio/nonspeech_00515.wav,11.401
+nonspeech_00516,nonspeech,WHITE_NOISE,,/kaggle/working/eval_audio/nonspeech_00516.wav,6.883
+nonspeech_00517,nonspeech,BROWN_NOISE,,/kaggle/working/eval_audio/nonspeech_00517.wav,9.669
+nonspeech_00518,nonspeech,MAINS_HUM,,/kaggle/working/eval_audio/nonspeech_00518.wav,4.548
+nonspeech_00519,nonspeech,TONES,,/kaggle/working/eval_audio/nonspeech_00519.wav,11.922

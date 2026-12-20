@@ -1,0 +1,13 @@
+primary,checker,scope,keep_pct,primary_CERns_all,primary_CERns_kept,primary_WER_kept
+large_v3_turbo_openai,moss_transcribe_diarize,target_domain,19.3,72.94,13.04,19.12
+large_v3_turbo_openai,moss_transcribe_diarize,all_speech,33.6,37.42,9.5,20.37
+large_v3_turbo_openai,turbo_urdu_kingabzpro,target_domain,48.3,72.94,19.15,23.86
+large_v3_turbo_openai,turbo_urdu_kingabzpro,all_speech,66.2,37.42,11.33,22.14
+moss_transcribe_diarize,large_v3_turbo_openai,target_domain,19.3,70.01,14.93,21.65
+moss_transcribe_diarize,large_v3_turbo_openai,all_speech,33.6,56.79,11.74,24.55
+moss_transcribe_diarize,turbo_urdu_kingabzpro,target_domain,15.3,70.01,15.18,21.4
+moss_transcribe_diarize,turbo_urdu_kingabzpro,all_speech,29.6,56.79,11.19,24.1
+turbo_urdu_kingabzpro,large_v3_turbo_openai,target_domain,48.3,46.15,20.36,28.54
+turbo_urdu_kingabzpro,large_v3_turbo_openai,all_speech,66.2,26.06,12.21,24.72
+turbo_urdu_kingabzpro,moss_transcribe_diarize,target_domain,15.3,46.15,14.15,22.51
+turbo_urdu_kingabzpro,moss_transcribe_diarize,all_speech,29.6,26.06,9.6,21.8

@@ -1,0 +1,5 @@
+primary,checker,scope,keep_pct,primary_CERns_all,primary_CERns_kept,primary_WER_kept
+large_v3_openai,large_v3_urdu_kingabzpro,target_domain,76.8,43.67,19.87,24.59
+large_v3_openai,large_v3_urdu_kingabzpro,all_speech,85.4,23.68,12.39,21.96
+large_v3_urdu_kingabzpro,large_v3_openai,target_domain,76.8,33.43,19.21,23.81
+large_v3_urdu_kingabzpro,large_v3_openai,all_speech,85.4,19.08,12.01,21.04

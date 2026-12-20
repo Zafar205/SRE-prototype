@@ -1,0 +1,4 @@
+model,ALL_SPEECH|WER,ALL_SPEECH|CER,ALL_SPEECH|CERns,fleurs|WER,fleurs|CER,fleurs|CERns,urduspeech-CS|WER,urduspeech-CS|CER,urduspeech-CS|CERns,urduspeech-Std|WER,urduspeech-Std|CER,urduspeech-Std|CERns,urdu_script_%,repetition_%,empty_on_speech_%,hallucination_%,RTF,target_domain_CERns
+turbo_urdu_kingabzpro,36.16,23.79,26.06,23.98,8.89,9.65,52.68,48.64,55.04,46.33,32.4,33.81,100.0,1.2,0.2,100.0,0.14,44.42
+large_v3_turbo_openai,49.18,36.0,37.42,21.91,7.73,8.38,102.89,89.11,91.41,50.16,44.2,47.32,98.93,3.8,0.0,100.0,0.12,69.36
+moss_transcribe_diarize,62.65,47.63,56.79,54.23,38.63,45.98,74.05,59.91,71.78,69.73,56.61,67.55,41.82,0.4,0.0,20.0,0.57,69.66
